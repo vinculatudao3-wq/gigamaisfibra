@@ -57,15 +57,44 @@ a { text-decoration: none; color: inherit; }
 }
 
 .logo-img {
-  height: 52px;
+  height: 54px;
   width: auto;
   display: block;
   border-radius: 6px;
+  object-fit: contain;
+}
+
+/* Fallback do logo caso a imagem não carregue */
+.logo-fallback {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--azul-profundo);
+  letter-spacing: 1px;
+}
+
+.logo-fallback i {
+  color: var(--verde-neon);
+  font-size: 1.7rem;
+}
+
+.logo-fallback strong {
+  color: var(--verde-neon);
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.logo-fallback small {
+  font-size: .8rem;
+  color: var(--azul-vivo);
+  letter-spacing: 2px;
 }
 
 .nav ul {
   display: flex;
-  gap: 22px;
+  gap: 20px;
   list-style: none;
 }
 
@@ -73,7 +102,7 @@ a { text-decoration: none; color: inherit; }
   font-weight: 700;
   color: var(--azul-profundo);
   transition: color .2s;
-  font-size: .96rem;
+  font-size: .94rem;
 }
 
 .nav a:hover { color: var(--verde-escuro); }
@@ -89,7 +118,7 @@ a { text-decoration: none; color: inherit; }
   gap: 8px;
   transition: transform .2s, background .2s;
   box-shadow: 0 4px 12px rgba(37, 211, 102, .35);
-  font-size: .92rem;
+  font-size: .9rem;
 }
 
 .btn-whatsapp-header:hover {
@@ -111,7 +140,7 @@ a { text-decoration: none; color: inherit; }
   position: relative;
   background: linear-gradient(135deg, #00127a 0%, #003b8e 45%, #00b33c 100%);
   color: #fff;
-  padding: 95px 0 75px;
+  padding: 90px 0 75px;
   overflow: hidden;
 }
 
@@ -255,7 +284,7 @@ a { text-decoration: none; color: inherit; }
   margin: 0 auto;
 }
 
-/* Suporte Brasil */
+/* Suporte Técnico Grid */
 .suporte {
   background: var(--branco);
   border-top: 4px solid var(--azul-vivo);
@@ -263,19 +292,22 @@ a { text-decoration: none; color: inherit; }
 
 .suporte-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 22px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
   margin-bottom: 36px;
 }
 
 .suporte-card {
   background: var(--cinza);
   border-radius: 16px;
-  padding: 28px 20px;
+  padding: 30px 24px;
   text-align: center;
   box-shadow: var(--sombra);
   border-bottom: 4px solid var(--azul-neon);
   transition: transform .25s, border-color .25s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
 .suporte-card:hover {
@@ -284,7 +316,7 @@ a { text-decoration: none; color: inherit; }
 }
 
 .suporte-card i {
-  font-size: 2rem;
+  font-size: 2.2rem;
   color: var(--azul-neon);
   margin-bottom: 12px;
 }
@@ -293,13 +325,33 @@ a { text-decoration: none; color: inherit; }
 
 .suporte-card h3 {
   color: var(--azul-profundo);
-  font-size: 1.05rem;
+  font-size: 1.1rem;
   margin-bottom: 8px;
 }
 
 .suporte-card p {
-  font-size: .9rem;
+  font-size: .92rem;
   color: #4b5563;
+  margin-bottom: 18px;
+}
+
+.btn-card-whats {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--verde-whats);
+  color: #fff;
+  font-weight: 700;
+  padding: 10px 18px;
+  border-radius: 30px;
+  font-size: .9rem;
+  transition: background .2s, transform .2s;
+}
+
+.btn-card-whats:hover {
+  background: #1ebe57;
+  transform: translateY(-2px);
 }
 
 .suporte-cta {
@@ -314,99 +366,66 @@ a { text-decoration: none; color: inherit; }
 
 .suporte-obs i { color: var(--azul-neon); }
 
-/* Planos */
-.planos { background: var(--cinza); }
+/* Como Funciona */
+.como-funciona {
+  background: var(--cinza);
+}
 
-.planos-grid {
+.passos-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 26px;
 }
 
-.plano-card {
+.passo-item {
   background: #fff;
   border-radius: 18px;
-  padding: 34px 26px;
+  padding: 34px 24px;
   text-align: center;
   box-shadow: var(--sombra);
   position: relative;
-  transition: transform .25s;
   border-top: 5px solid var(--azul-neon);
+  transition: transform .25s;
 }
 
-.plano-card:hover { transform: translateY(-6px); }
-
-.plano-card.destaque {
+.passo-item:hover {
+  transform: translateY(-6px);
   border-top-color: var(--verde-neon);
-  transform: scale(1.04);
-  box-shadow: 0 16px 36px rgba(0, 230, 77, .28);
 }
 
-.badge {
+.passo-numero {
   position: absolute;
-  top: -14px;
+  top: -16px;
   left: 50%;
   transform: translateX(-50%);
-  background: var(--verde-neon);
-  color: #001a5c;
-  font-size: .75rem;
-  font-weight: 800;
-  padding: 6px 16px;
-  border-radius: 20px;
-  text-transform: uppercase;
-  letter-spacing: .5px;
-}
-
-.plano-icon {
-  font-size: 2.2rem;
-  color: var(--azul-neon);
-  margin-bottom: 10px;
-}
-
-.plano-card.destaque .plano-icon { color: var(--verde-escuro); }
-
-.plano-card h3 {
-  color: var(--azul-profundo);
-  margin-bottom: 14px;
-}
-
-.preco {
-  font-size: 2.4rem;
-  font-weight: 800;
-  color: var(--azul-profundo);
-  margin-bottom: 20px;
-}
-
-.preco span { font-size: 1.2rem; }
-.preco small { font-size: .95rem; font-weight: 500; color: #777; }
-
-.plano-card ul {
-  list-style: none;
-  text-align: left;
-  margin-bottom: 24px;
-}
-
-.plano-card ul li {
-  padding: 7px 0;
+  background: var(--azul-profundo);
+  color: var(--verde-neon);
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
   display: flex;
   align-items: center;
-  gap: 10px;
-  color: #374151;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1rem;
+  border: 2px solid var(--verde-neon);
+}
+
+.passo-item i {
+  font-size: 2.4rem;
+  color: var(--azul-neon);
+  margin: 14px 0 12px;
+}
+
+.passo-item h3 {
+  color: var(--azul-profundo);
+  margin-bottom: 8px;
+}
+
+.passo-item p {
+  color: #4b5563;
   font-size: .95rem;
 }
-
-.plano-card ul li i { color: var(--verde-escuro); }
-
-.btn-plan {
-  background: var(--azul-vivo);
-  color: #fff;
-  width: 100%;
-  justify-content: center;
-}
-
-.plano-card.destaque .btn-plan { background: var(--verde-whats); }
-.btn-plan:hover { background: var(--azul-profundo); }
-.plano-card.destaque .btn-plan:hover { background: #1ebe57; }
 
 /* Vantagens */
 .vantagens { background: var(--branco); }
@@ -635,6 +654,14 @@ a { text-decoration: none; color: inherit; }
   border-radius: 10px;
 }
 
+.footer-fallback {
+  color: #fff;
+}
+
+.footer-fallback small {
+  color: var(--verde-neon);
+}
+
 .footer-col p {
   font-size: .92rem;
   opacity: .9;
@@ -705,12 +732,10 @@ a { text-decoration: none; color: inherit; }
 }
 
 @media (max-width: 960px) {
-  .planos-grid,
-  .vantagens-grid {
+  .vantagens-grid,
+  .passos-grid {
     grid-template-columns: 1fr;
   }
-
-  .plano-card.destaque { transform: scale(1); }
 
   .cobertura-flex,
   .empresa-grid {
