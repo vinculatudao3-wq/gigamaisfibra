@@ -47,7 +47,7 @@ const observer = new IntersectionObserver((entries) => {
 }, { threshold: 0.12 });
 
 document.querySelectorAll(
-  '.plano-card, .vantagem-item, .empresa-info, .politica-conteudo, .suporte-card'
+  '.suporte-card, .passo-item, .vantagem-item, .empresa-info, .politica-conteudo'
 ).forEach(el => {
   el.style.opacity = '0';
   el.style.transform = 'translateY(30px)';
