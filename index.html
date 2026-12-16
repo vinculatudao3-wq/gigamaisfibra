@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Giga Mais Fibra - Suporte técnico e atendimento via WhatsApp para todo o Brasil. Internet fibra óptica de alta velocidade, planos residenciais e empresariais. Sede em Carmo/RJ.">
-  <meta name="keywords" content="suporte Giga Mais Fibra, internet fibra, suporte técnico Brasil, provedor internet, fibra óptica, atendimento WhatsApp, Carmo RJ">
-  <title>Giga Mais Fibra | Suporte e Atendimento para Todo o Brasil</title>
+  <meta name="description" content="Suporte técnico Giga Mais Fibra para todo o Brasil. Atendimento via WhatsApp para problemas de conexão, lentidão, configuração de roteador e suporte técnico em geral. Sede em Carmo/RJ.">
+  <meta name="keywords" content="suporte Giga Mais Fibra, suporte técnico internet, internet fibra, suporte Brasil, atendimento WhatsApp, Carmo RJ">
+  <title>Giga Mais Fibra | Suporte Técnico para Todo o Brasil</title>
   <link rel="icon" type="image/png" href="logo.png">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -16,21 +16,26 @@
   <header class="header">
     <div class="container header-flex">
       <a href="#inicio" class="logo">
-        <img src="logo.png" alt="Giga Mais Fibra" class="logo-img">
+        <!-- Se a imagem logo.png estiver na pasta, ela aparece. Se não, o fallback com o nome estilizado aparece -->
+        <img src="logo.png" alt="Giga Mais Fibra" class="logo-img" onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='flex';">
+        <div id="logoFallback" class="logo-fallback" style="display: none;">
+          <i class="fa-solid fa-wifi"></i>
+          <span>GIGA<strong>+</strong> <small>FIBRA</small></span>
+        </div>
       </a>
 
       <nav class="nav" id="nav">
         <ul>
           <li><a href="#inicio">Início</a></li>
           <li><a href="#suporte">Suporte Brasil</a></li>
-          <li><a href="#planos">Planos</a></li>
-          <li><a href="#vantagens">Vantagens</a></li>
+          <li><a href="#como-funciona">Como Funciona</a></li>
+          <li><a href="#vantagens">Diferenciais</a></li>
           <li><a href="#empresa">Empresa</a></li>
           <li><a href="#contato">Contato</a></li>
         </ul>
       </nav>
 
-      <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Preciso%20de%20suporte%20da%20Giga%20Mais%20Fibra." class="btn-whatsapp-header" target="_blank" rel="noopener">
+      <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Preciso%20de%20suporte%20t%C3%A9cnico%20da%20Giga%20Mais%20Fibra." class="btn-whatsapp-header" target="_blank" rel="noopener">
         <i class="fa-brands fa-whatsapp"></i> Suporte no WhatsApp
       </a>
 
@@ -44,194 +49,202 @@
   <section class="hero" id="inicio">
     <div class="hero-overlay"></div>
     <div class="container hero-content">
-      <span class="hero-tag"><i class="fa-solid fa-earth-americas"></i> Atendimento em Todo o Brasil</span>
-      <h1>Suporte Técnico <span>Giga Mais Fibra</span> para Todo o Brasil</h1>
-      <p>Está com lentidão, sem conexão ou dúvidas sobre sua internet fibra? Nosso suporte via WhatsApp atende clientes de <strong>todo o território nacional</strong>, com equipe técnica especializada e resposta rápida.</p>
+      <span class="hero-tag"><i class="fa-solid fa-earth-americas"></i> Suporte Técnico em Todo o Brasil</span>
+      <h1>Central de <span>Suporte Técnico</span> Giga Mais Fibra</h1>
+      <p>Está sem internet, com lentidão ou dificuldades para configurar seu roteador? Nossa equipe técnica atende clientes de <strong>todo o território nacional</strong> via WhatsApp, com agilidade e atendimento humano.</p>
 
       <div class="hero-buttons">
-        <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Preciso%20de%20suporte%20t%C3%A9cnico%20agora." class="btn btn-whatsapp" target="_blank" rel="noopener">
-          <i class="fa-brands fa-whatsapp"></i> Falar com o Suporte
+        <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Preciso%20de%20suporte%20t%C3%A9cnico%20agora." class="btn btn-whatsapp btn-grande" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i> Abrir Chamado Técnico
         </a>
-        <a href="#planos" class="btn btn-primary">
-          <i class="fa-solid fa-bolt"></i> Ver Planos
+        <a href="#suporte" class="btn btn-primary">
+          <i class="fa-solid fa-screwdriver-wrench"></i> Ver Tipos de Suporte
         </a>
       </div>
 
       <div class="hero-features">
-        <div><i class="fa-solid fa-earth-americas"></i><span>Suporte Nacional</span></div>
-        <div><i class="fa-solid fa-gauge-high"></i><span>Fibra Ultrarrápida</span></div>
-        <div><i class="fa-solid fa-shield-halved"></i><span>Conexão Estável</span></div>
-        <div><i class="fa-solid fa-headset"></i><span>Atendimento Humano</span></div>
+        <div><i class="fa-solid fa-earth-americas"></i><span>Atendimento Nacional</span></div>
+        <div><i class="fa-solid fa-headset"></i><span>Suporte Humano</span></div>
+        <div><i class="fa-solid fa-bolt"></i><span>Resposta Ágil</span></div>
+        <div><i class="fa-solid fa-shield-halved"></i><span>Segurança e Estabilidade</span></div>
       </div>
     </div>
   </section>
 
-  <!-- Suporte Brasil (Destaque) -->
+  <!-- Suporte Técnico -->
   <section class="suporte section" id="suporte">
     <div class="container">
       <div class="section-title">
-        <span>Central de Suporte</span>
-        <h2>Suporte Técnico para Todo o Brasil</h2>
-        <p>Independente do estado ou cidade onde você está, o atendimento da Giga Mais Fibra está disponível em âmbito nacional via WhatsApp.</p>
+        <span>Em que podemos ajudar?</span>
+        <h2>Suporte Técnico Especializado</h2>
+        <p>Atendimento para todo o Brasil via WhatsApp. Escolha o assunto e fale diretamente com nossa equipe técnica.</p>
       </div>
 
       <div class="suporte-grid">
         <div class="suporte-card">
+          <i class="fa-solid fa-plug-circle-xmark"></i>
+          <h3>Sem Conexão</h3>
+          <p>Ficou sem internet? Realizamos diagnóstico remoto e orientamos os procedimentos para restabelecer sua conexão.</p>
+          <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Estou%20sem%20conex%C3%A3o%20e%20preciso%20de%20suporte." class="btn-card-whats" target="_blank" rel="noopener">
+            <i class="fa-brands fa-whatsapp"></i> Falar com técnico
+          </a>
+        </div>
+
+        <div class="suporte-card">
+          <i class="fa-solid fa-gauge-high"></i>
+          <h3>Lentidão na Internet</h3>
+          <p>Sua velocidade caiu ou está travando? Verificamos sinal, roteador e possíveis interferências na sua rede.</p>
+          <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Minha%20internet%20est%C3%A1%20lenta%20e%20preciso%20de%20suporte." class="btn-card-whats" target="_blank" rel="noopener">
+            <i class="fa-brands fa-whatsapp"></i> Falar com técnico
+          </a>
+        </div>
+
+        <div class="suporte-card">
           <i class="fa-solid fa-wifi"></i>
-          <h3>Sem Conexão ou Lentidão?</h3>
-          <p>Nossa equipe realiza diagnóstico remoto, orienta a configuração do roteador e aciona manutenção quando necessário.</p>
+          <h3>Wi-Fi e Roteador</h3>
+          <p>Auxílio na configuração de roteadores, repetidores, alteração de senha e otimização do sinal Wi-Fi.</p>
+          <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Preciso%20de%20ajuda%20com%20meu%20Wi-Fi%20ou%20roteador." class="btn-card-whats" target="_blank" rel="noopener">
+            <i class="fa-brands fa-whatsapp"></i> Falar com técnico
+          </a>
         </div>
+
         <div class="suporte-card">
-          <i class="fa-solid fa-screwdriver-wrench"></i>
-          <h3>Configuração e Instalação</h3>
-          <p>Auxílio na configuração de roteadores, redes Wi-Fi, repetidores, IP fixo e equipamentos empresariais.</p>
+          <i class="fa-solid fa-tower-broadcast"></i>
+          <h3>Sinal e Equipamentos</h3>
+          <p>Identificação de falhas em equipamentos, cabos, ONU/ONT e verificação de sinal óptico.</p>
+          <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Preciso%20verificar%20sinal%20e%20equipamentos%20da%20minha%20conex%C3%A3o." class="btn-card-whats" target="_blank" rel="noopener">
+            <i class="fa-brands fa-whatsapp"></i> Falar com técnico
+          </a>
         </div>
+
         <div class="suporte-card">
-          <i class="fa-solid fa-file-invoice-dollar"></i>
-          <h3>Financeiro e Contratos</h3>
-          <p>Segunda via de boleto, alteração de plano, dúvidas sobre faturas, upgrades e condições contratuais.</p>
+          <i class="fa-solid fa-building"></i>
+          <h3>Suporte Empresarial</h3>
+          <p>Atendimento prioritário para empresas, verificação de redes corporativas e suporte técnico dedicado.</p>
+          <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Sou%20empresa%20e%20preciso%20de%20suporte%20t%C3%A9cnico." class="btn-card-whats" target="_blank" rel="noopener">
+            <i class="fa-brands fa-whatsapp"></i> Falar com técnico
+          </a>
         </div>
+
         <div class="suporte-card">
-          <i class="fa-solid fa-building-columns"></i>
-          <h3>Atendimento Empresarial</h3>
-          <p>Suporte dedicado para empresas, com prioridade, SLA e acompanhamento técnico especializado.</p>
+          <i class="fa-solid fa-circle-question"></i>
+          <h3>Dúvidas Técnicas</h3>
+          <p>Dúvidas sobre funcionamento da rede, configuração de dispositivos, IP, DNS e utilização dos serviços.</p>
+          <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20t%C3%A9cnica%20sobre%20a%20internet." class="btn-card-whats" target="_blank" rel="noopener">
+            <i class="fa-brands fa-whatsapp"></i> Falar com técnico
+          </a>
         </div>
       </div>
 
       <div class="suporte-cta">
-        <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Sou%20cliente%20e%20preciso%20de%20suporte%20t%C3%A9cnico%20da%20Giga%20Mais%20Fibra." class="btn btn-whatsapp btn-grande" target="_blank" rel="noopener">
+        <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Preciso%20abrir%20um%20chamado%20de%20suporte%20t%C3%A9cnico." class="btn btn-whatsapp btn-grande" target="_blank" rel="noopener">
           <i class="fa-brands fa-whatsapp"></i> Abrir Chamado no WhatsApp
         </a>
-        <p class="suporte-obs"><i class="fa-solid fa-circle-info"></i> Atendimento para clientes de <strong>todo o Brasil</strong>. Sede administrativa em Carmo/RJ.</p>
+        <p class="suporte-obs"><i class="fa-solid fa-circle-info"></i> O suporte técnico da Giga Mais Fibra atende clientes de <strong>todo o Brasil</strong>. Nossa sede administrativa fica em Carmo/RJ.</p>
       </div>
     </div>
   </section>
 
-  <!-- Planos -->
-  <section class="planos section" id="planos">
+  <!-- Como Funciona -->
+  <section class="como-funciona section" id="como-funciona">
     <div class="container">
       <div class="section-title">
-        <span>Nossos Planos</span>
-        <h2>Escolha o plano ideal para você</h2>
-        <p>Velocidade, estabilidade e preço justo. Todos os planos contam com suporte via WhatsApp para todo o Brasil.</p>
+        <span>Atendimento Simples e Direto</span>
+        <h2>Como funciona o nosso suporte</h2>
+        <p>Sem burocracia e sem robôs. Você fala direto com um técnico pelo WhatsApp.</p>
       </div>
 
-      <div class="planos-grid">
-        <div class="plano-card">
-          <div class="plano-icon"><i class="fa-solid fa-house"></i></div>
-          <h3>Residencial Básico</h3>
-          <div class="preco"><span>R$</span>69<small>,90/mês</small></div>
-          <ul>
-            <li><i class="fa-solid fa-check"></i> 100 Mega de velocidade</li>
-            <li><i class="fa-solid fa-check"></i> Wi-Fi incluso</li>
-            <li><i class="fa-solid fa-check"></i> Instalação grátis</li>
-            <li><i class="fa-solid fa-check"></i> Suporte nacional via WhatsApp</li>
-          </ul>
-          <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Residencial%20B%C3%A1sico%20de%20100%20Mega." class="btn btn-plan" target="_blank" rel="noopener">
-            <i class="fa-brands fa-whatsapp"></i> Quero este plano
-          </a>
+      <div class="passos-grid">
+        <div class="passo-item">
+          <div class="passo-numero">1</div>
+          <i class="fa-brands fa-whatsapp"></i>
+          <h3>Chame no WhatsApp</h3>
+          <p>Clique em qualquer botão de contato da página e envie sua mensagem para nossa central de suporte.</p>
         </div>
 
-        <div class="plano-card destaque">
-          <div class="badge">Mais Vendido</div>
-          <div class="plano-icon"><i class="fa-solid fa-star"></i></div>
-          <h3>Residencial Plus</h3>
-          <div class="preco"><span>R$</span>89<small>,90/mês</small></div>
-          <ul>
-            <li><i class="fa-solid fa-check"></i> 300 Mega de velocidade</li>
-            <li><i class="fa-solid fa-check"></i> Roteador dual band</li>
-            <li><i class="fa-solid fa-check"></i> Instalação grátis</li>
-            <li><i class="fa-solid fa-check"></i> Suporte prioritário nacional</li>
-          </ul>
-          <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Residencial%20Plus%20de%20300%20Mega." class="btn btn-plan" target="_blank" rel="noopener">
-            <i class="fa-brands fa-whatsapp"></i> Quero este plano
-          </a>
+        <div class="passo-item">
+          <div class="passo-numero">2</div>
+          <i class="fa-solid fa-headset"></i>
+          <h3>Atendimento Técnico</h3>
+          <p>Nossa equipe recolhe as informações necessárias e realiza o diagnóstico remoto da sua conexão.</p>
         </div>
 
-        <div class="plano-card">
-          <div class="plano-icon"><i class="fa-solid fa-building"></i></div>
-          <h3>Empresarial</h3>
-          <div class="preco"><span>R$</span>149<small>,90/mês</small></div>
-          <ul>
-            <li><i class="fa-solid fa-check"></i> 500 Mega de velocidade</li>
-            <li><i class="fa-solid fa-check"></i> IP fixo opcional</li>
-            <li><i class="fa-solid fa-check"></i> SLA garantido</li>
-            <li><i class="fa-solid fa-check"></i> Atendimento dedicado</li>
-          </ul>
-          <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Empresarial%20de%20500%20Mega." class="btn btn-plan" target="_blank" rel="noopener">
-            <i class="fa-brands fa-whatsapp"></i> Quero este plano
-          </a>
+        <div class="passo-item">
+          <div class="passo-numero">3</div>
+          <i class="fa-solid fa-circle-check"></i>
+          <h3>Solução e Acompanhamento</h3>
+          <p>Resolvemos o problema ou orientamos os próximos passos, mantendo você informado durante todo o processo.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Vantagens -->
+  <!-- Vantagens / Diferenciais -->
   <section class="vantagens section" id="vantagens">
     <div class="container">
       <div class="section-title">
-        <span>Por que escolher a Giga Mais Fibra?</span>
-        <h2>Vantagens que fazem a diferença</h2>
+        <span>Nossos Diferenciais</span>
+        <h2>Por que confiar na Giga Mais Fibra?</h2>
       </div>
 
       <div class="vantagens-grid">
         <div class="vantagem-item">
           <i class="fa-solid fa-earth-americas"></i>
-          <h3>Suporte em Todo o Brasil</h3>
-          <p>Atendimento técnico e comercial nacional via WhatsApp, sem barreiras geográficas.</p>
+          <h3>Atendimento Nacional</h3>
+          <p>Suporte técnico disponível para clientes de todo o Brasil através dos nossos canais digitais.</p>
+        </div>
+        <div class="vantagem-item">
+          <i class="fa-solid fa-user-gear"></i>
+          <h3>Atendimento Humano</h3>
+          <p>Você conversa com técnicos de verdade, sem filas infinitas e sem respostas automáticas.</p>
         </div>
         <div class="vantagem-item">
           <i class="fa-solid fa-bolt"></i>
-          <h3>Velocidade Real</h3>
-          <p>Fibra óptica de ponta a ponta, com velocidade simétrica e sem quedas constantes.</p>
+          <h3>Diagnóstico Rápido</h3>
+          <p>Análise ágil da sua conexão para identificar a causa do problema e reduzir o tempo de solução.</p>
+        </div>
+        <div class="vantagem-item">
+          <i class="fa-solid fa-shield-halved"></i>
+          <h3>Rede Monitorada</h3>
+          <p>Nossa infraestrutura é acompanhada continuamente para garantir estabilidade e segurança.</p>
         </div>
         <div class="vantagem-item">
           <i class="fa-solid fa-clock"></i>
-          <h3>Resposta Rápida</h3>
-          <p>Equipe técnica própria e atendimento ágil para resolver seu problema o quanto antes.</p>
+          <h3>Suporte Ágil</h3>
+          <p>Atendimento rápido via WhatsApp para resolver dúvidas técnicas do dia a dia.</p>
         </div>
         <div class="vantagem-item">
-          <i class="fa-solid fa-lock"></i>
-          <h3>Conexão Segura</h3>
-          <p>Rede monitorada 24 horas por dia, com proteção e estabilidade garantidas.</p>
-        </div>
-        <div class="vantagem-item">
-          <i class="fa-solid fa-wifi"></i>
-          <h3>Wi-Fi de Qualidade</h3>
-          <p>Roteadores modernos inclusos para uma cobertura completa na sua casa ou empresa.</p>
-        </div>
-        <div class="vantagem-item">
-          <i class="fa-solid fa-hand-holding-dollar"></i>
-          <h3>Preço Justo</h3>
-          <p>Planos sem taxas escondidas e com o melhor custo-benefício para o seu bolso.</p>
+          <i class="fa-solid fa-screwdriver-wrench"></i>
+          <h3>Equipe Especializada</h3>
+          <p>Profissionais preparados para lidar com roteadores, ONUs, Wi-Fi, sinal óptico e redes em geral.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Cobertura / Atuação -->
+  <!-- Cobertura / Atendimento Brasil -->
   <section class="cobertura section" id="cobertura">
     <div class="container cobertura-flex">
       <div class="cobertura-texto">
         <span class="tag">Suporte Nacional • Sede em Carmo/RJ</span>
-        <h2>Atendimento no Brasil inteiro</h2>
-        <p>A Giga Mais Fibra atua com <strong>suporte técnico e atendimento comercial para todo o Brasil</strong>. Nossa sede administrativa está localizada em Carmo/RJ, mas nossos canais digitais atendem clientes de qualquer estado do território nacional.</p>
+        <h2>Suporte para todo o Brasil</h2>
+        <p>A Giga Mais Fibra oferece <strong>suporte técnico para clientes de todo o território nacional</strong>. Nosso endereço em Carmo/RJ é a sede administrativa da empresa, enquanto o atendimento técnico acontece de forma digital via WhatsApp para qualquer região do Brasil.</p>
 
         <ul class="cobertura-lista">
           <li><i class="fa-solid fa-check-circle"></i> Suporte técnico nacional via WhatsApp</li>
-          <li><i class="fa-solid fa-check-circle"></i> Atendimento comercial para todo o Brasil</li>
+          <li><i class="fa-solid fa-check-circle"></i> Atendimento para todos os estados do Brasil</li>
           <li><i class="fa-solid fa-check-circle"></i> Sede administrativa: Carmo - RJ</li>
-          <li><i class="fa-solid fa-check-circle"></i> Canais digitais 24h para abertura de chamados</li>
+          <li><i class="fa-solid fa-check-circle"></i> Canal direto com técnicos especializados</li>
         </ul>
 
-        <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Quero%20saber%20se%20o%20suporte%20atende%20a%20minha%20regi%C3%A3o." class="btn btn-whatsapp" target="_blank" rel="noopener">
-          <i class="fa-brands fa-whatsapp"></i> Consultar Atendimento
+        <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Quero%20falar%20com%20o%20suporte%20t%C3%A9cnico%20da%20Giga%20Mais%20Fibra." class="btn btn-whatsapp" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i> Falar com o Suporte
         </a>
       </div>
 
       <div class="cobertura-mapa">
         <i class="fa-solid fa-map-location-dot"></i>
-        <p>Suporte Nacional — Brasil</p>
+        <p>Suporte Técnico Nacional</p>
         <small>Sede Administrativa: Carmo/RJ</small>
       </div>
     </div>
@@ -271,10 +284,10 @@
             <li><strong>Estado:</strong> Rio de Janeiro</li>
           </ul>
 
-          <h3><i class="fa-solid fa-envelope"></i> Contatos e Suporte</h3>
+          <h3><i class="fa-solid fa-envelope"></i> Contatos Técnicos</h3>
           <ul>
             <li><strong>E-mail:</strong> <a href="mailto:fiscal@sumicity.net.br">fiscal@sumicity.net.br</a></li>
-            <li><strong>WhatsApp (Suporte Nacional):</strong> (13) 98188-7178</li>
+            <li><strong>WhatsApp (Suporte Brasil):</strong> (13) 98188-7178</li>
             <li><strong>Abrangência do Suporte:</strong> Todo o Brasil</li>
           </ul>
         </div>
@@ -285,9 +298,9 @@
   <!-- Contato / CTA -->
   <section class="contato section" id="contato">
     <div class="container contato-box">
-      <h2>Precisa de suporte ou quer contratar?</h2>
-      <p>Fale agora com a nossa equipe pelo WhatsApp. Atendimento para clientes de <strong>todo o Brasil</strong>.</p>
-      <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Quero%20falar%20com%20o%20suporte%20da%20Giga%20Mais%20Fibra." class="btn btn-whatsapp btn-grande" target="_blank" rel="noopener">
+      <h2>Precisa de suporte técnico agora?</h2>
+      <p>Nossa equipe está pronta para atender você pelo WhatsApp. Atendimento para clientes de <strong>todo o Brasil</strong>.</p>
+      <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Preciso%20de%20suporte%20t%C3%A9cnico%20da%20Giga%20Mais%20Fibra." class="btn btn-whatsapp btn-grande" target="_blank" rel="noopener">
         <i class="fa-brands fa-whatsapp"></i> Chamar no WhatsApp
       </a>
     </div>
@@ -305,13 +318,13 @@
         <p>A <strong>Giga Mais Fibra Telecomunicações S.A.</strong>, inscrita no CNPJ 07.714.104/0001-07, com sede administrativa na Praça Presidente Getúlio Vargas, 148, Centro, Carmo/RJ, CEP 28640-000, valoriza a privacidade e a segurança dos dados pessoais de seus clientes, visitantes e usuários do site. Esta Política de Privacidade descreve como coletamos, utilizamos, armazenamos e protegemos as informações fornecidas por você, em conformidade com a Lei Geral de Proteção de Dados Pessoais (LGPD - Lei nº 13.709/2018) e demais legislações aplicáveis.</p>
 
         <h3>1. Coleta de Informações</h3>
-        <p>Coletamos informações pessoais quando você entra em contato conosco por meio do WhatsApp, e-mail, formulários ou ao contratar nossos serviços. Os dados coletados podem incluir: nome completo, endereço, telefone, e-mail, CPF/CNPJ e informações necessárias para a prestação dos serviços de telecomunicações e suporte técnico. Também podemos coletar dados de navegação, como endereço IP, tipo de navegador e páginas visitadas, com o objetivo de melhorar a experiência do usuário em nosso site.</p>
+        <p>Coletamos informações pessoais quando você entra em contato conosco por meio do WhatsApp, e-mail ou canais de atendimento para solicitar suporte técnico. Os dados coletados podem incluir: nome completo, telefone, e-mail, endereço de atendimento e informações necessárias para diagnóstico e resolução de problemas técnicos. Também podemos coletar dados de navegação, como endereço IP, tipo de navegador e páginas visitadas, com o objetivo de melhorar a experiência do usuário em nosso site.</p>
 
         <h3>2. Uso das Informações</h3>
-        <p>As informações coletadas são utilizadas para: prestar e melhorar nossos serviços de internet fibra óptica; realizar atendimento comercial e suporte técnico em todo o Brasil; entrar em contato para resolver chamados e dúvidas; enviar comunicações sobre planos, promoções e novidades (mediante consentimento); cumprir obrigações legais e regulatórias; e garantir a segurança e a integridade de nossos sistemas e da rede.</p>
+        <p>As informações coletadas são utilizadas para: prestar suporte técnico e atendimento ao cliente em todo o Brasil; diagnosticar e solucionar problemas de conexão, lentidão, sinal e equipamentos; entrar em contato para acompanhamento de chamados técnicos; cumprir obrigações legais e regulatórias; e garantir a segurança e a integridade de nossos sistemas e da rede.</p>
 
         <h3>3. Compartilhamento de Dados</h3>
-        <p>A Giga Mais Fibra não vende, aluga ou compartilha seus dados pessoais com terceiros para fins comerciais. O compartilhamento ocorre apenas com prestadores de serviços essenciais à operação (como equipes técnicas, sistemas de faturamento e plataformas de atendimento), sempre sob contratos de confidencialidade, ou quando exigido por lei ou autoridade competente.</p>
+        <p>A Giga Mais Fibra não vende, aluga ou compartilha seus dados pessoais com terceiros para fins comerciais. O compartilhamento ocorre apenas com prestadores de serviços essenciais à operação técnica (como equipes de suporte e manutenção), sempre sob contratos de confidencialidade, ou quando exigido por lei ou autoridade competente.</p>
 
         <h3>4. Cookies e Tecnologias Semelhantes</h3>
         <p>Nosso site pode utilizar cookies e tecnologias similares para melhorar a navegação, personalizar conteúdo e analisar o tráfego. Você pode desativar os cookies nas configurações do seu navegador, mas isso pode afetar algumas funcionalidades do site. Ao continuar navegando, você concorda com o uso de cookies conforme descrito nesta política.</p>
@@ -326,7 +339,7 @@
         <p>Os dados pessoais serão armazenados pelo tempo necessário para cumprir as finalidades para as quais foram coletados, bem como para atender obrigações legais, contratuais e regulatórias. Após esse período, os dados serão eliminados ou anonimizados de forma segura.</p>
 
         <h3>8. Atendimento Nacional</h3>
-        <p>O suporte e o atendimento da Giga Mais Fibra são oferecidos para clientes de todo o Brasil por meio de canais digitais. O endereço físico em Carmo/RJ refere-se exclusivamente à sede administrativa da empresa, não limitando a abrangência do suporte nacional.</p>
+        <p>O suporte técnico da Giga Mais Fibra é oferecido para clientes de todo o Brasil por meio de canais digitais. O endereço físico em Carmo/RJ refere-se exclusivamente à sede administrativa da empresa, não limitando a abrangência do suporte nacional.</p>
 
         <h3>9. Alterações nesta Política</h3>
         <p>A Giga Mais Fibra reserva-se o direito de atualizar esta Política de Privacidade a qualquer momento, para refletir mudanças legais, técnicas ou operacionais. Recomendamos que você revise esta página periodicamente. O uso contínuo de nossos serviços após a publicação de alterações implica concordância com a política atualizada.</p>
@@ -344,10 +357,14 @@
     <div class="container footer-grid">
       <div class="footer-col">
         <a href="#inicio" class="logo footer-logo">
-          <img src="logo.png" alt="Giga Mais Fibra" class="logo-img">
+          <img src="logo.png" alt="Giga Mais Fibra" class="logo-img" onerror="this.style.display='none'; document.getElementById('logoFallbackFooter').style.display='flex';">
+          <div id="logoFallbackFooter" class="logo-fallback footer-fallback" style="display: none;">
+            <i class="fa-solid fa-wifi"></i>
+            <span>GIGA<strong>+</strong> <small>FIBRA</small></span>
+          </div>
         </a>
-        <p>Internet fibra óptica de alta velocidade com suporte técnico para todo o Brasil e atendimento humanizado via WhatsApp.</p>
-        <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20preciso%20de%20atendimento." class="btn btn-whatsapp footer-whats" target="_blank" rel="noopener">
+        <p>Central de suporte técnico para clientes de todo o Brasil. Atendimento humanizado e especializado via WhatsApp.</p>
+        <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20preciso%20de%20suporte%20t%C3%A9cnico." class="btn btn-whatsapp footer-whats" target="_blank" rel="noopener">
           <i class="fa-brands fa-whatsapp"></i> Suporte Nacional
         </a>
       </div>
@@ -357,8 +374,8 @@
         <ul>
           <li><a href="#inicio">Início</a></li>
           <li><a href="#suporte">Suporte Brasil</a></li>
-          <li><a href="#planos">Planos</a></li>
-          <li><a href="#vantagens">Vantagens</a></li>
+          <li><a href="#como-funciona">Como Funciona</a></li>
+          <li><a href="#vantagens">Diferenciais</a></li>
           <li><a href="#empresa">Empresa</a></li>
           <li><a href="#politica">Política de Privacidade</a></li>
         </ul>
@@ -381,7 +398,7 @@
   </footer>
 
   <!-- Botão flutuante WhatsApp -->
-  <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20falar%20com%20o%20suporte." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Fale no WhatsApp">
+  <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20preciso%20de%20suporte%20t%C3%A9cnico." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Fale no WhatsApp">
     <i class="fa-brands fa-whatsapp"></i>
   </a>
 
