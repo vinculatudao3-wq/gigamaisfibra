@@ -25,10 +25,11 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   anchor.addEventListener('click', function (e) {
     const targetId = this.getAttribute('href');
     if (targetId === '#') return;
+
     const target = document.querySelector(targetId);
     if (target) {
       e.preventDefault();
-      const offset = 80;
+      const offset = 90;
       const top = target.getBoundingClientRect().top + window.scrollY - offset;
       window.scrollTo({ top, behavior: 'smooth' });
     }
@@ -45,7 +46,9 @@ const observer = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.12 });
 
-document.querySelectorAll('.plano-card, .vantagem-item, .empresa-info, .politica-conteudo').forEach(el => {
+document.querySelectorAll(
+  '.plano-card, .vantagem-item, .empresa-info, .politica-conteudo, .suporte-card'
+).forEach(el => {
   el.style.opacity = '0';
   el.style.transform = 'translateY(30px)';
   el.style.transition = 'opacity .6s ease, transform .6s ease';
