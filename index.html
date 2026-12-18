@@ -1,407 +1,439 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Suporte técnico Giga Mais Fibra para todo o Brasil. Atendimento via WhatsApp para problemas de conexão, lentidão, configuração de roteador e suporte técnico em geral. Sede em Carmo/RJ.">
-  <meta name="keywords" content="suporte Giga Mais Fibra, suporte técnico internet, internet fibra, suporte Brasil, atendimento WhatsApp, Carmo RJ">
-  <title>Giga Mais Fibra | Suporte Técnico para Todo o Brasil</title>
-  <link rel="icon" type="image/png" href="logo.png">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sp Bikes - Bicicletas e Peças | Cambuci, São Paulo</title>
+    <meta name="description" content="Sp Bikes Bicicletas e Peças LTDA - Loja especializada em bicicletas, peças e acessórios no Cambuci, São Paulo. 21 anos de tradição. CNPJ 07.405.516/0001-65.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
 
-  <!-- Topo / Navbar -->
-  <header class="header">
-    <div class="container header-flex">
-      <a href="#inicio" class="logo">
-        <!-- Se a imagem logo.png estiver na pasta, ela aparece. Se não, o fallback com o nome estilizado aparece -->
-        <img src="logo.png" alt="Giga Mais Fibra" class="logo-img" onerror="this.style.display='none'; document.getElementById('logoFallback').style.display='flex';">
-        <div id="logoFallback" class="logo-fallback" style="display: none;">
-          <i class="fa-solid fa-wifi"></i>
-          <span>GIGA<strong>+</strong> <small>FIBRA</small></span>
+    <!-- Top Bar -->
+    <div class="topbar">
+        <div class="container topbar-content">
+            <span><i class="fas fa-phone-alt"></i> (11) 3865-4792</span>
+            <span><i class="fas fa-map-marker-alt"></i> Rua da Independência, 503 - Loja 1 - Cambuci, São Paulo</span>
+            <span><i class="fas fa-clock"></i> Seg a Sex: 9h às 18h | Sáb: 9h às 13h</span>
         </div>
-      </a>
-
-      <nav class="nav" id="nav">
-        <ul>
-          <li><a href="#inicio">Início</a></li>
-          <li><a href="#suporte">Suporte Brasil</a></li>
-          <li><a href="#como-funciona">Como Funciona</a></li>
-          <li><a href="#vantagens">Diferenciais</a></li>
-          <li><a href="#empresa">Empresa</a></li>
-          <li><a href="#contato">Contato</a></li>
-        </ul>
-      </nav>
-
-      <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Preciso%20de%20suporte%20t%C3%A9cnico%20da%20Giga%20Mais%20Fibra." class="btn-whatsapp-header" target="_blank" rel="noopener">
-        <i class="fa-brands fa-whatsapp"></i> Suporte no WhatsApp
-      </a>
-
-      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
-        <i class="fa-solid fa-bars"></i>
-      </button>
-    </div>
-  </header>
-
-  <!-- Hero -->
-  <section class="hero" id="inicio">
-    <div class="hero-overlay"></div>
-    <div class="container hero-content">
-      <span class="hero-tag"><i class="fa-solid fa-earth-americas"></i> Suporte Técnico em Todo o Brasil</span>
-      <h1>Central de <span>Suporte Técnico</span> Giga Mais Fibra</h1>
-      <p>Está sem internet, com lentidão ou dificuldades para configurar seu roteador? Nossa equipe técnica atende clientes de <strong>todo o território nacional</strong> via WhatsApp, com agilidade e atendimento humano.</p>
-
-      <div class="hero-buttons">
-        <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Preciso%20de%20suporte%20t%C3%A9cnico%20agora." class="btn btn-whatsapp btn-grande" target="_blank" rel="noopener">
-          <i class="fa-brands fa-whatsapp"></i> Abrir Chamado Técnico
-        </a>
-        <a href="#suporte" class="btn btn-primary">
-          <i class="fa-solid fa-screwdriver-wrench"></i> Ver Tipos de Suporte
-        </a>
-      </div>
-
-      <div class="hero-features">
-        <div><i class="fa-solid fa-earth-americas"></i><span>Atendimento Nacional</span></div>
-        <div><i class="fa-solid fa-headset"></i><span>Suporte Humano</span></div>
-        <div><i class="fa-solid fa-bolt"></i><span>Resposta Ágil</span></div>
-        <div><i class="fa-solid fa-shield-halved"></i><span>Segurança e Estabilidade</span></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Suporte Técnico -->
-  <section class="suporte section" id="suporte">
-    <div class="container">
-      <div class="section-title">
-        <span>Em que podemos ajudar?</span>
-        <h2>Suporte Técnico Especializado</h2>
-        <p>Atendimento para todo o Brasil via WhatsApp. Escolha o assunto e fale diretamente com nossa equipe técnica.</p>
-      </div>
-
-      <div class="suporte-grid">
-        <div class="suporte-card">
-          <i class="fa-solid fa-plug-circle-xmark"></i>
-          <h3>Sem Conexão</h3>
-          <p>Ficou sem internet? Realizamos diagnóstico remoto e orientamos os procedimentos para restabelecer sua conexão.</p>
-          <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Estou%20sem%20conex%C3%A3o%20e%20preciso%20de%20suporte." class="btn-card-whats" target="_blank" rel="noopener">
-            <i class="fa-brands fa-whatsapp"></i> Falar com técnico
-          </a>
-        </div>
-
-        <div class="suporte-card">
-          <i class="fa-solid fa-gauge-high"></i>
-          <h3>Lentidão na Internet</h3>
-          <p>Sua velocidade caiu ou está travando? Verificamos sinal, roteador e possíveis interferências na sua rede.</p>
-          <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Minha%20internet%20est%C3%A1%20lenta%20e%20preciso%20de%20suporte." class="btn-card-whats" target="_blank" rel="noopener">
-            <i class="fa-brands fa-whatsapp"></i> Falar com técnico
-          </a>
-        </div>
-
-        <div class="suporte-card">
-          <i class="fa-solid fa-wifi"></i>
-          <h3>Wi-Fi e Roteador</h3>
-          <p>Auxílio na configuração de roteadores, repetidores, alteração de senha e otimização do sinal Wi-Fi.</p>
-          <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Preciso%20de%20ajuda%20com%20meu%20Wi-Fi%20ou%20roteador." class="btn-card-whats" target="_blank" rel="noopener">
-            <i class="fa-brands fa-whatsapp"></i> Falar com técnico
-          </a>
-        </div>
-
-        <div class="suporte-card">
-          <i class="fa-solid fa-tower-broadcast"></i>
-          <h3>Sinal e Equipamentos</h3>
-          <p>Identificação de falhas em equipamentos, cabos, ONU/ONT e verificação de sinal óptico.</p>
-          <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Preciso%20verificar%20sinal%20e%20equipamentos%20da%20minha%20conex%C3%A3o." class="btn-card-whats" target="_blank" rel="noopener">
-            <i class="fa-brands fa-whatsapp"></i> Falar com técnico
-          </a>
-        </div>
-
-        <div class="suporte-card">
-          <i class="fa-solid fa-building"></i>
-          <h3>Suporte Empresarial</h3>
-          <p>Atendimento prioritário para empresas, verificação de redes corporativas e suporte técnico dedicado.</p>
-          <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Sou%20empresa%20e%20preciso%20de%20suporte%20t%C3%A9cnico." class="btn-card-whats" target="_blank" rel="noopener">
-            <i class="fa-brands fa-whatsapp"></i> Falar com técnico
-          </a>
-        </div>
-
-        <div class="suporte-card">
-          <i class="fa-solid fa-circle-question"></i>
-          <h3>Dúvidas Técnicas</h3>
-          <p>Dúvidas sobre funcionamento da rede, configuração de dispositivos, IP, DNS e utilização dos serviços.</p>
-          <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20t%C3%A9cnica%20sobre%20a%20internet." class="btn-card-whats" target="_blank" rel="noopener">
-            <i class="fa-brands fa-whatsapp"></i> Falar com técnico
-          </a>
-        </div>
-      </div>
-
-      <div class="suporte-cta">
-        <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Preciso%20abrir%20um%20chamado%20de%20suporte%20t%C3%A9cnico." class="btn btn-whatsapp btn-grande" target="_blank" rel="noopener">
-          <i class="fa-brands fa-whatsapp"></i> Abrir Chamado no WhatsApp
-        </a>
-        <p class="suporte-obs"><i class="fa-solid fa-circle-info"></i> O suporte técnico da Giga Mais Fibra atende clientes de <strong>todo o Brasil</strong>. Nossa sede administrativa fica em Carmo/RJ.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Como Funciona -->
-  <section class="como-funciona section" id="como-funciona">
-    <div class="container">
-      <div class="section-title">
-        <span>Atendimento Simples e Direto</span>
-        <h2>Como funciona o nosso suporte</h2>
-        <p>Sem burocracia e sem robôs. Você fala direto com um técnico pelo WhatsApp.</p>
-      </div>
-
-      <div class="passos-grid">
-        <div class="passo-item">
-          <div class="passo-numero">1</div>
-          <i class="fa-brands fa-whatsapp"></i>
-          <h3>Chame no WhatsApp</h3>
-          <p>Clique em qualquer botão de contato da página e envie sua mensagem para nossa central de suporte.</p>
-        </div>
-
-        <div class="passo-item">
-          <div class="passo-numero">2</div>
-          <i class="fa-solid fa-headset"></i>
-          <h3>Atendimento Técnico</h3>
-          <p>Nossa equipe recolhe as informações necessárias e realiza o diagnóstico remoto da sua conexão.</p>
-        </div>
-
-        <div class="passo-item">
-          <div class="passo-numero">3</div>
-          <i class="fa-solid fa-circle-check"></i>
-          <h3>Solução e Acompanhamento</h3>
-          <p>Resolvemos o problema ou orientamos os próximos passos, mantendo você informado durante todo o processo.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Vantagens / Diferenciais -->
-  <section class="vantagens section" id="vantagens">
-    <div class="container">
-      <div class="section-title">
-        <span>Nossos Diferenciais</span>
-        <h2>Por que confiar na Giga Mais Fibra?</h2>
-      </div>
-
-      <div class="vantagens-grid">
-        <div class="vantagem-item">
-          <i class="fa-solid fa-earth-americas"></i>
-          <h3>Atendimento Nacional</h3>
-          <p>Suporte técnico disponível para clientes de todo o Brasil através dos nossos canais digitais.</p>
-        </div>
-        <div class="vantagem-item">
-          <i class="fa-solid fa-user-gear"></i>
-          <h3>Atendimento Humano</h3>
-          <p>Você conversa com técnicos de verdade, sem filas infinitas e sem respostas automáticas.</p>
-        </div>
-        <div class="vantagem-item">
-          <i class="fa-solid fa-bolt"></i>
-          <h3>Diagnóstico Rápido</h3>
-          <p>Análise ágil da sua conexão para identificar a causa do problema e reduzir o tempo de solução.</p>
-        </div>
-        <div class="vantagem-item">
-          <i class="fa-solid fa-shield-halved"></i>
-          <h3>Rede Monitorada</h3>
-          <p>Nossa infraestrutura é acompanhada continuamente para garantir estabilidade e segurança.</p>
-        </div>
-        <div class="vantagem-item">
-          <i class="fa-solid fa-clock"></i>
-          <h3>Suporte Ágil</h3>
-          <p>Atendimento rápido via WhatsApp para resolver dúvidas técnicas do dia a dia.</p>
-        </div>
-        <div class="vantagem-item">
-          <i class="fa-solid fa-screwdriver-wrench"></i>
-          <h3>Equipe Especializada</h3>
-          <p>Profissionais preparados para lidar com roteadores, ONUs, Wi-Fi, sinal óptico e redes em geral.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Cobertura / Atendimento Brasil -->
-  <section class="cobertura section" id="cobertura">
-    <div class="container cobertura-flex">
-      <div class="cobertura-texto">
-        <span class="tag">Suporte Nacional • Sede em Carmo/RJ</span>
-        <h2>Suporte para todo o Brasil</h2>
-        <p>A Giga Mais Fibra oferece <strong>suporte técnico para clientes de todo o território nacional</strong>. Nosso endereço em Carmo/RJ é a sede administrativa da empresa, enquanto o atendimento técnico acontece de forma digital via WhatsApp para qualquer região do Brasil.</p>
-
-        <ul class="cobertura-lista">
-          <li><i class="fa-solid fa-check-circle"></i> Suporte técnico nacional via WhatsApp</li>
-          <li><i class="fa-solid fa-check-circle"></i> Atendimento para todos os estados do Brasil</li>
-          <li><i class="fa-solid fa-check-circle"></i> Sede administrativa: Carmo - RJ</li>
-          <li><i class="fa-solid fa-check-circle"></i> Canal direto com técnicos especializados</li>
-        </ul>
-
-        <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Quero%20falar%20com%20o%20suporte%20t%C3%A9cnico%20da%20Giga%20Mais%20Fibra." class="btn btn-whatsapp" target="_blank" rel="noopener">
-          <i class="fa-brands fa-whatsapp"></i> Falar com o Suporte
-        </a>
-      </div>
-
-      <div class="cobertura-mapa">
-        <i class="fa-solid fa-map-location-dot"></i>
-        <p>Suporte Técnico Nacional</p>
-        <small>Sede Administrativa: Carmo/RJ</small>
-      </div>
-    </div>
-  </section>
-
-  <!-- Empresa -->
-  <section class="empresa section" id="empresa">
-    <div class="container">
-      <div class="section-title">
-        <span>Quem Somos</span>
-        <h2>Giga Mais Fibra Telecomunicações</h2>
-        <p>Informações institucionais e dados de registro da nossa empresa.</p>
-      </div>
-
-      <div class="empresa-grid">
-        <div class="empresa-info">
-          <h3><i class="fa-solid fa-building"></i> Dados da Empresa</h3>
-          <ul>
-            <li><strong>Razão Social:</strong> Giga Mais Fibra Telecomunicacoes S.a.</li>
-            <li><strong>Nome Fantasia:</strong> Giga Mais Fibra</li>
-            <li><strong>CNPJ:</strong> 07.714.104/0001-07</li>
-            <li><strong>Inscrição Estadual RJ:</strong> 78.030.84-4</li>
-            <li><strong>Data de Abertura:</strong> 23/11/2005</li>
-            <li><strong>Porte:</strong> Sem Enquadramento</li>
-            <li><strong>Natureza Jurídica:</strong> Sociedade Anônima Aberta</li>
-            <li><strong>Atividade Principal:</strong> 61.10-8-03 - Serviços de comunicação multimídia - SCM</li>
-          </ul>
-        </div>
-
-        <div class="empresa-info">
-          <h3><i class="fa-solid fa-location-dot"></i> Sede Administrativa</h3>
-          <ul>
-            <li><strong>Logradouro:</strong> Praça Presidente Getúlio Vargas, 148</li>
-            <li><strong>Bairro:</strong> Centro</li>
-            <li><strong>CEP:</strong> 28640-000</li>
-            <li><strong>Município:</strong> Carmo</li>
-            <li><strong>Estado:</strong> Rio de Janeiro</li>
-          </ul>
-
-          <h3><i class="fa-solid fa-envelope"></i> Contatos Técnicos</h3>
-          <ul>
-            <li><strong>E-mail:</strong> <a href="mailto:fiscal@sumicity.net.br">fiscal@sumicity.net.br</a></li>
-            <li><strong>WhatsApp (Suporte Brasil):</strong> (13) 98188-7178</li>
-            <li><strong>Abrangência do Suporte:</strong> Todo o Brasil</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contato / CTA -->
-  <section class="contato section" id="contato">
-    <div class="container contato-box">
-      <h2>Precisa de suporte técnico agora?</h2>
-      <p>Nossa equipe está pronta para atender você pelo WhatsApp. Atendimento para clientes de <strong>todo o Brasil</strong>.</p>
-      <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Preciso%20de%20suporte%20t%C3%A9cnico%20da%20Giga%20Mais%20Fibra." class="btn btn-whatsapp btn-grande" target="_blank" rel="noopener">
-        <i class="fa-brands fa-whatsapp"></i> Chamar no WhatsApp
-      </a>
-    </div>
-  </section>
-
-  <!-- Política de Privacidade -->
-  <section class="politica section" id="politica">
-    <div class="container">
-      <div class="section-title">
-        <span>Transparência</span>
-        <h2>Política de Privacidade</h2>
-      </div>
-
-      <div class="politica-conteudo">
-        <p>A <strong>Giga Mais Fibra Telecomunicações S.A.</strong>, inscrita no CNPJ 07.714.104/0001-07, com sede administrativa na Praça Presidente Getúlio Vargas, 148, Centro, Carmo/RJ, CEP 28640-000, valoriza a privacidade e a segurança dos dados pessoais de seus clientes, visitantes e usuários do site. Esta Política de Privacidade descreve como coletamos, utilizamos, armazenamos e protegemos as informações fornecidas por você, em conformidade com a Lei Geral de Proteção de Dados Pessoais (LGPD - Lei nº 13.709/2018) e demais legislações aplicáveis.</p>
-
-        <h3>1. Coleta de Informações</h3>
-        <p>Coletamos informações pessoais quando você entra em contato conosco por meio do WhatsApp, e-mail ou canais de atendimento para solicitar suporte técnico. Os dados coletados podem incluir: nome completo, telefone, e-mail, endereço de atendimento e informações necessárias para diagnóstico e resolução de problemas técnicos. Também podemos coletar dados de navegação, como endereço IP, tipo de navegador e páginas visitadas, com o objetivo de melhorar a experiência do usuário em nosso site.</p>
-
-        <h3>2. Uso das Informações</h3>
-        <p>As informações coletadas são utilizadas para: prestar suporte técnico e atendimento ao cliente em todo o Brasil; diagnosticar e solucionar problemas de conexão, lentidão, sinal e equipamentos; entrar em contato para acompanhamento de chamados técnicos; cumprir obrigações legais e regulatórias; e garantir a segurança e a integridade de nossos sistemas e da rede.</p>
-
-        <h3>3. Compartilhamento de Dados</h3>
-        <p>A Giga Mais Fibra não vende, aluga ou compartilha seus dados pessoais com terceiros para fins comerciais. O compartilhamento ocorre apenas com prestadores de serviços essenciais à operação técnica (como equipes de suporte e manutenção), sempre sob contratos de confidencialidade, ou quando exigido por lei ou autoridade competente.</p>
-
-        <h3>4. Cookies e Tecnologias Semelhantes</h3>
-        <p>Nosso site pode utilizar cookies e tecnologias similares para melhorar a navegação, personalizar conteúdo e analisar o tráfego. Você pode desativar os cookies nas configurações do seu navegador, mas isso pode afetar algumas funcionalidades do site. Ao continuar navegando, você concorda com o uso de cookies conforme descrito nesta política.</p>
-
-        <h3>5. Segurança dos Dados</h3>
-        <p>Adotamos medidas técnicas e administrativas adequadas para proteger seus dados pessoais contra acessos não autorizados, perda, alteração ou destruição. Nossa rede é monitorada continuamente, e o acesso às informações é restrito a colaboradores autorizados e treinados.</p>
-
-        <h3>6. Direitos do Titular</h3>
-        <p>Nos termos da LGPD, você tem direito a: confirmar a existência de tratamento de seus dados; acessar seus dados; corrigir dados incompletos ou desatualizados; solicitar a anonimização, bloqueio ou eliminação de dados desnecessários; e revogar o consentimento a qualquer momento. Para exercer esses direitos, entre em contato pelo e-mail fiscal@sumicity.net.br ou pelo WhatsApp (13) 98188-7178.</p>
-
-        <h3>7. Retenção dos Dados</h3>
-        <p>Os dados pessoais serão armazenados pelo tempo necessário para cumprir as finalidades para as quais foram coletados, bem como para atender obrigações legais, contratuais e regulatórias. Após esse período, os dados serão eliminados ou anonimizados de forma segura.</p>
-
-        <h3>8. Atendimento Nacional</h3>
-        <p>O suporte técnico da Giga Mais Fibra é oferecido para clientes de todo o Brasil por meio de canais digitais. O endereço físico em Carmo/RJ refere-se exclusivamente à sede administrativa da empresa, não limitando a abrangência do suporte nacional.</p>
-
-        <h3>9. Alterações nesta Política</h3>
-        <p>A Giga Mais Fibra reserva-se o direito de atualizar esta Política de Privacidade a qualquer momento, para refletir mudanças legais, técnicas ou operacionais. Recomendamos que você revise esta página periodicamente. O uso contínuo de nossos serviços após a publicação de alterações implica concordância com a política atualizada.</p>
-
-        <h3>10. Contato</h3>
-        <p>Em caso de dúvidas sobre esta Política de Privacidade ou sobre o tratamento de seus dados pessoais, entre em contato conosco pelo e-mail <a href="mailto:fiscal@sumicity.net.br">fiscal@sumicity.net.br</a> ou pelo WhatsApp (13) 98188-7178. Estamos à disposição para esclarecer qualquer questionamento.</p>
-
-        <p class="politica-data">Última atualização: dezembro de 2026.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer-grid">
-      <div class="footer-col">
-        <a href="#inicio" class="logo footer-logo">
-          <img src="logo.png" alt="Giga Mais Fibra" class="logo-img" onerror="this.style.display='none'; document.getElementById('logoFallbackFooter').style.display='flex';">
-          <div id="logoFallbackFooter" class="logo-fallback footer-fallback" style="display: none;">
-            <i class="fa-solid fa-wifi"></i>
-            <span>GIGA<strong>+</strong> <small>FIBRA</small></span>
-          </div>
-        </a>
-        <p>Central de suporte técnico para clientes de todo o Brasil. Atendimento humanizado e especializado via WhatsApp.</p>
-        <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20preciso%20de%20suporte%20t%C3%A9cnico." class="btn btn-whatsapp footer-whats" target="_blank" rel="noopener">
-          <i class="fa-brands fa-whatsapp"></i> Suporte Nacional
-        </a>
-      </div>
-
-      <div class="footer-col">
-        <h4>Navegação</h4>
-        <ul>
-          <li><a href="#inicio">Início</a></li>
-          <li><a href="#suporte">Suporte Brasil</a></li>
-          <li><a href="#como-funciona">Como Funciona</a></li>
-          <li><a href="#vantagens">Diferenciais</a></li>
-          <li><a href="#empresa">Empresa</a></li>
-          <li><a href="#politica">Política de Privacidade</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col">
-        <h4>Contato</h4>
-        <ul>
-          <li><i class="fa-brands fa-whatsapp"></i> (13) 98188-7178 — Suporte Brasil</li>
-          <li><i class="fa-solid fa-envelope"></i> fiscal@sumicity.net.br</li>
-          <li><i class="fa-solid fa-location-dot"></i> Sede: Praça Pres. Getúlio Vargas, 148 - Centro, Carmo/RJ</li>
-          <li><i class="fa-solid fa-file-invoice"></i> CNPJ: 07.714.104/0001-07</li>
-        </ul>
-      </div>
     </div>
 
-    <div class="footer-bottom">
-      <p>&copy; 2026 Giga Mais Fibra Telecomunicações S.A. Todos os direitos reservados.</p>
-    </div>
-  </footer>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+            <a href="#home" class="logo">
+                <i class="fas fa-bicycle"></i>
+                <div>
+                    <span class="logo-main">SP BIKES</span>
+                    <span class="logo-sub">Bicicletas e Peças</span>
+                </div>
+            </a>
+            <nav class="nav" id="nav">
+                <ul>
+                    <li><a href="#home"><i class="fas fa-home"></i> Início</a></li>
+                    <li><a href="#sobre"><i class="fas fa-info-circle"></i> Sobre</a></li>
+                    <li><a href="#produtos"><i class="fas fa-store"></i> Produtos</a></li>
+                    <li><a href="#servicos"><i class="fas fa-tools"></i> Serviços</a></li>
+                    <li><a href="#empresa"><i class="fas fa-building"></i> Empresa</a></li>
+                    <li><a href="#contato"><i class="fas fa-envelope"></i> Contato</a></li>
+                    <li><a href="#privacidade"><i class="fas fa-shield-alt"></i> Privacidade</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
 
-  <!-- Botão flutuante WhatsApp -->
-  <a href="https://wa.me/5513981887178?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20preciso%20de%20suporte%20t%C3%A9cnico." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Fale no WhatsApp">
-    <i class="fa-brands fa-whatsapp"></i>
-  </a>
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="badge"><i class="fas fa-star"></i> 21 anos de tradição</span>
+                <h1>Pedale com quem entende de <span>bicicletas</span></h1>
+                <p>Bicicletas, peças, acessórios e manutenção especializada no coração do Cambuci, São Paulo. Qualidade e confiança desde 2005.</p>
+                <div class="hero-buttons">
+                    <a href="#produtos" class="btn btn-primary"><i class="fas fa-bicycle"></i> Ver Produtos</a>
+                    <a href="#contato" class="btn btn-outline"><i class="fas fa-phone"></i> Fale Conosco</a>
+                </div>
+                <div class="hero-stats">
+                    <div><strong>21+</strong><span>Anos de mercado</span></div>
+                    <div><strong>100%</strong><span>Clientes satisfeitos</span></div>
+                    <div><strong>SP</strong><span>Cambuci, São Paulo</span></div>
+                </div>
+            </div>
+            <div class="hero-icon">
+                <i class="fas fa-bicycle"></i>
+            </div>
+        </div>
+    </section>
 
-  <script src="script.js"></script>
+    <!-- Sobre -->
+    <section class="section sobre" id="sobre">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-info-circle"></i> Sobre a Loja</span>
+                <h2>Sp Bikes: paixão por duas rodas</h2>
+                <p>Desde 2005, a Sp Bikes atende ciclistas de toda a região do Cambuci com bicicletas, peças e acessórios de qualidade.</p>
+            </div>
+            <div class="sobre-grid">
+                <div class="sobre-card">
+                    <i class="fas fa-award"></i>
+                    <h3>21 Anos de Experiência</h3>
+                    <p>Fundada em 24/05/2005, somos referência em bicicletas e peças no bairro do Cambuci, com atendimento personalizado e produtos de qualidade.</p>
+                </div>
+                <div class="sobre-card">
+                    <i class="fas fa-hand-holding-heart"></i>
+                    <h3>Atendimento Próximo</h3>
+                    <p>Você é atendido por quem entende do assunto. Orientamos desde a escolha da bicicleta ideal até a manutenção e troca de peças.</p>
+                </div>
+                <div class="sobre-card">
+                    <i class="fas fa-bicycle"></i>
+                    <h3>Variedade de Produtos</h3>
+                    <p>Bicicletas urbanas, infantis, peças, pneus, câmaras, acessórios e componentes para todos os estilos de pedal.</p>
+                </div>
+                <div class="sobre-card">
+                    <i class="fas fa-shield-halved"></i>
+                    <h3>Confiança Comprovada</h3>
+                    <p>Micro empresa legalmente constituída, cadastrada sob o CNPJ 07.405.516/0001-65, com inscrição estadual ativa e emissores de nota fiscal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produtos -->
+    <section class="section produtos" id="produtos">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-tag"><i class="fas fa-store"></i> Nossos Produtos</span>
+                <h2>Encontre o que você precisa</h2>
+                <p>Trabalhamos com os melhores produtos para o seu pedal.</p>
+            </div>
+            <div class="produtos-grid">
+                <div class="produto-card">
+                    <div class="produto-icon"><i class="fas fa-bicycle"></i></div>
+                    <h3>Bicicletas</h3>
+                    <p>Mountain bike, speed, urbana, infantil e elétrica. Diversas marcas e modelos para todos os perfis.</p>
+                    <span class="tag">Ver modelos</span>
+                </div>
+                <div class="produto-card">
+                    <div class="produto-icon"><i class="fas fa-gear"></i></div>
+                    <h3>Peças e Componentes</h3>
+                    <p>Correntes, câmbios, freios, pedivela, selins, guidões e tudo para reparar sua bike.</p>
+                    <span class="tag">Ver peças</span>
+                </div>
+                <div class="produto-card">
+                    <div class="produto-icon"><i class="fas fa-circle-notch"></i></div>
+                    <h3>Pneus e Câmaras</h3>
+                    <p>Pneus de estrada, trilha e uso urbano, além de câmaras de ar, protetores e válvulas.</p>
+                    <span class="tag">Ver pneus</span>
+                </div>
+                <div class="produto-card">
+                    <div class="produto-icon"><i class="fas fa-helmet-safety"></i></div>
+                    <h3>Acessórios</h3>
+                    <p>Capacetes, luvas, buzinas, lanternas, cadeados, bagageiros e muito mais para sua segurança.</p>
+                    <span class="tag">Ver acessórios</span>
+                </div>
+                <div class="produto-card">
+                    <div class="produto-icon"><i class="fas fa-child"></i></div>
+                    <h3>Linha Infantil</h3>
+                    <p>Bicicletas infantis com rodinhas, capacetes, joelheiras e itens para os pequenos ciclistas.</p>
+                    <span class="tag">Ver infantil</span>
+                </div>
+                <div class="produto-card">
+                    <div class="produto-icon"><i class="fas fa-bolt"></i></div>
+                    <h3>Bikes Elétricas</h3>
+                    <p>Bicicletas elétricas com baterias de alta autonomia e assistência de pedal, ideais para o dia a dia.</p>
+                    <span class="tag">Ver elétricas</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços -->
+    <section class="section servicos" id="servicos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-tools"></i> Serviços</span>
+                <h2>Manutenção e cuidados com sua bike</h2>
+                <p>Conte com a Sp Bikes para manter sua bicicleta em perfeito estado.</p>
+            </div>
+            <div class="servicos-grid">
+                <div class="servico-item">
+                    <i class="fas fa-wrench"></i>
+                    <h4>Revisão Completa</h4>
+                    <p>Revisão geral da bicicleta, ajuste de freios, troca de peças e lubrificação.</p>
+                </div>
+                <div class="servico-item">
+                    <i class="fas fa-gears"></i>
+                    <h4>Troca de Peças</h4>
+                    <p>Substituição de câmbios, correntes, pneus, câmaras e demais componentes.</p>
+                </div>
+                <div class="servico-item">
+                    <i class="fas fa-circle-check"></i>
+                    <h4>Regulagem de Freios</h4>
+                    <p>Ajuste de freios V-brake e a disco, garantindo segurança no seu pedal.</p>
+                </div>
+                <div class="servico-item">
+                    <i class="fas fa-screwdriver-wrench"></i>
+                    <h4>Montagem</h4>
+                    <p>Montagem de bicicletas novas, com ajuste de selim, guidão e calibragem.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Empresa / Dados -->
+    <section class="section empresa" id="empresa">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-building"></i> Dados da Empresa</span>
+                <h2>Informações de Registro</h2>
+                <p>Transparência e regularidade são prioridades para a Sp Bikes.</p>
+            </div>
+            <div class="empresa-grid">
+                <div class="empresa-item">
+                    <i class="fas fa-id-card"></i>
+                    <div>
+                        <span>Razão Social</span>
+                        <strong>Sp Bikes Bicicletas e Pecas LTDA</strong>
+                    </div>
+                </div>
+                <div class="empresa-item">
+                    <i class="fas fa-store"></i>
+                    <div>
+                        <span>Nome Fantasia</span>
+                        <strong>Sp Bikes</strong>
+                    </div>
+                </div>
+                <div class="empresa-item">
+                    <i class="fas fa-file-invoice"></i>
+                    <div>
+                        <span>CNPJ</span>
+                        <strong>07.405.516/0001-65</strong>
+                    </div>
+                </div>
+                <div class="empresa-item">
+                    <i class="fas fa-barcode"></i>
+                    <div>
+                        <span>Inscrição Estadual (SP)</span>
+                        <strong>117.065.459.116</strong>
+                    </div>
+                </div>
+                <div class="empresa-item">
+                    <i class="fas fa-calendar-check"></i>
+                    <div>
+                        <span>Data de Abertura</span>
+                        <strong>24/05/2005</strong>
+                    </div>
+                </div>
+                <div class="empresa-item">
+                    <i class="fas fa-briefcase"></i>
+                    <div>
+                        <span>Porte</span>
+                        <strong>Micro Empresa</strong>
+                    </div>
+                </div>
+                <div class="empresa-item">
+                    <i class="fas fa-scale-balanced"></i>
+                    <div>
+                        <span>Natureza Jurídica</span>
+                        <strong>Sociedade Empresária Limitada</strong>
+                    </div>
+                </div>
+                <div class="empresa-item">
+                    <i class="fas fa-bicycle"></i>
+                    <div>
+                        <span>Atividade Principal</span>
+                        <strong>47.63-6-03 - Comércio varejista de bicicletas e triciclos; peças e acessórios</strong>
+                    </div>
+                </div>
+                <div class="empresa-item">
+                    <i class="fas fa-location-dot"></i>
+                    <div>
+                        <span>Endereço</span>
+                        <strong>Rua da Independência, 503 - Loja 1 - Cambuci, São Paulo - SP</strong>
+                    </div>
+                </div>
+                <div class="empresa-item">
+                    <i class="fas fa-mail-bulk"></i>
+                    <div>
+                        <span>CEP</span>
+                        <strong>01524-001</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="section contato" id="contato">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-tag"><i class="fas fa-envelope"></i> Contato</span>
+                <h2>Fale com a Sp Bikes</h2>
+                <p>Estamos prontos para atender você.</p>
+            </div>
+            <div class="contato-grid">
+                <div class="contato-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Telefone</h3>
+                    <p><a href="tel:+551138654792">(11) 3865-4792</a></p>
+                </div>
+                <div class="contato-card">
+                    <i class="fas fa-location-dot"></i>
+                    <h3>Endereço</h3>
+                    <p>Rua da Independência, 503 - Loja 1<br>Cambuci - São Paulo/SP<br>CEP: 01524-001</p>
+                </div>
+                <div class="contato-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Horário</h3>
+                    <p>Segunda a Sexta: 9h às 18h<br>Sábado: 9h às 13h<br>Domingo: Fechado</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Política de Privacidade -->
+    <section class="section privacidade" id="privacidade">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag"><i class="fas fa-shield-halved"></i> Política de Privacidade</span>
+                <h2>Política de Privacidade da Sp Bikes</h2>
+                <p>Última atualização: 01 de janeiro de 2025</p>
+            </div>
+            <div class="privacidade-conteudo">
+                <h3>1. Introdução</h3>
+                <p>A <strong>Sp Bikes Bicicletas e Pecas LTDA</strong>, inscrita no CNPJ sob o nº <strong>07.405.516/0001-65</strong>, com sede na Rua da Independência, 503 - Loja 1, Cambuci, São Paulo/SP, CEP 01524-001, valoriza a privacidade e a segurança dos dados pessoais de seus clientes, visitantes e usuários do site. Esta Política de Privacidade descreve como coletamos, utilizamos, armazenamos e protegemos as informações fornecidas por você ao utilizar nossos serviços e nosso site.</p>
+                <p>Ao acessar e utilizar o site da Sp Bikes, você declara estar ciente e concordar com as práticas descritas nesta política, em conformidade com a Lei Geral de Proteção de Dados Pessoais (LGPD - Lei nº 13.709/2018) e demais legislações aplicáveis.</p>
+
+                <h3>2. Dados Coletados</h3>
+                <p>Podemos coletar as seguintes categorias de dados pessoais:</p>
+                <ul>
+                    <li><strong>Dados de identificação:</strong> nome completo, CPF, RG, data de nascimento, endereço de e-mail e número de telefone;</li>
+                    <li><strong>Dados de contato:</strong> endereço residencial ou comercial, CEP, cidade e estado;</li>
+                    <li><strong>Dados de navegação:</strong> endereço IP, tipo de navegador, páginas visitadas, tempo de permanência no site e dados de cookies;</li>
+                    <li><strong>Dados de transações:</strong> informações relacionadas a compras, orçamentos e serviços solicitados.</li>
+                </ul>
+
+                <h3>3. Finalidade da Coleta</h3>
+                <p>Os dados pessoais coletados são utilizados para as seguintes finalidades:</p>
+                <ul>
+                    <li>Processar pedidos, orçamentos e prestação de serviços;</li>
+                    <li>Entrar em contato para esclarecer dúvidas ou fornecer suporte;</li>
+                    <li>Enviar comunicações sobre novidades, promoções e ofertas (mediante consentimento);</li>
+                    <li>Melhorar a experiência de navegação e personalizar o conteúdo do site;</li>
+                    <li>Cumprir obrigações legais, fiscais e regulatórias;</li>
+                    <li>Prevenir fraudes e garantir a segurança das transações.</li>
+                </ul>
+
+                <h3>4. Base Legal</h3>
+                <p>O tratamento dos dados pessoais é realizado com base nas seguintes hipóteses legais previstas na LGPD:</p>
+                <ul>
+                    <li><strong>Consentimento:</strong> quando você nos autoriza expressamente a tratar seus dados;</li>
+                    <li><strong>Execução de contrato:</strong> quando necessário para cumprir obrigações decorrentes de compra ou serviço;</li>
+                    <li><strong>Obrigação legal:</strong> quando exigido por lei ou autoridade competente;</li>
+                    <li><strong>Legítimo interesse:</strong> para melhorar nossos serviços e garantir segurança, respeitando seus direitos.</li>
+                </ul>
+
+                <h3>5. Compartilhamento de Dados</h3>
+                <p>A Sp Bikes não vende, aluga ou comercializa seus dados pessoais. O compartilhamento pode ocorrer apenas com:</p>
+                <ul>
+                    <li>Prestadores de serviços que auxiliam na operação do site e no atendimento ao cliente, sob obrigação de confidencialidade;</li>
+                    <li>Autoridades públicas, quando legalmente exigido;</li>
+                    <li>Parceiros comerciais, mediante seu consentimento prévio e expresso.</li>
+                </ul>
+
+                <h3>6. Cookies e Tecnologias Semelhantes</h3>
+                <p>Nosso site pode utilizar cookies e tecnologias similares para melhorar a experiência do usuário, analisar o tráfego e personalizar anúncios. Você pode desabilitar os cookies nas configurações do seu navegador, mas isso pode afetar algumas funcionalidades do site. O uso de cookies também está sujeito às políticas do Google, quando aplicável, especialmente em campanhas publicitárias veiculadas via Google Ads.</p>
+
+                <h3>7. Armazenamento e Segurança</h3>
+                <p>Os dados coletados são armazenados em ambientes seguros, com controles de acesso, criptografia e monitoramento contínuo. Adotamos medidas técnicas e administrativas adequadas para proteger suas informações contra acessos não autorizados, perda, alteração ou destruição. Os dados são mantidos pelo tempo necessário para cumprir as finalidades descritas ou conforme exigido por lei.</p>
+
+                <h3>8. Direitos do Titular</h3>
+                <p>Nos termos da LGPD, você tem direito a:</p>
+                <ul>
+                    <li>Confirmar a existência de tratamento de seus dados;</li>
+                    <li>Acessar seus dados pessoais;</li>
+                    <li>Corrigir dados incompletos, inexatos ou desatualizados;</li>
+                    <li>Solicitar a anonimização, bloqueio ou eliminação de dados desnecessários;</li>
+                    <li>Revogar o consentimento a qualquer momento;</li>
+                    <li>Solicitar a portabilidade dos dados;</li>
+                    <li>Obter informações sobre o compartilhamento de dados.</li>
+                </ul>
+                <p>Para exercer seus direitos, entre em contato pelo telefone <strong>(11) 3865-4792</strong> ou diretamente em nossa loja.</p>
+
+                <h3>9. Dados de Menores</h3>
+                <p>A Sp Bikes não coleta intencionalmente dados de menores de 18 anos sem o consentimento dos pais ou responsáveis legais. Caso identifiquemos coleta indevida, os dados serão eliminados.</p>
+
+                <h3>10. Alterações nesta Política</h3>
+                <p>Esta Política de Privacidade pode ser atualizada periodicamente para refletir mudanças nas práticas da empresa ou na legislação aplicável. Recomendamos que você revise esta página regularmente. O uso contínuo do site após alterações implica concordância com a nova versão.</p>
+
+                <h3>11. Contato</h3>
+                <p>Em caso de dúvidas sobre esta Política de Privacidade ou sobre o tratamento de seus dados pessoais, entre em contato:</p>
+                <ul>
+                    <li><strong>Sp Bikes Bicicletas e Pecas LTDA</strong></li>
+                    <li>CNPJ: 07.405.516/0001-65</li>
+                    <li>Endereço: Rua da Independência, 503 - Loja 1 - Cambuci, São Paulo/SP - CEP 01524-001</li>
+                    <li>Telefone: (11) 3865-4792</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="logo footer-logo">
+                    <i class="fas fa-bicycle"></i>
+                    <div>
+                        <span class="logo-main">SP BIKES</span>
+                        <span class="logo-sub">Bicicletas e Peças</span>
+                    </div>
+                </div>
+                <p>Há 21 anos pedalando junto com você. Bicicletas, peças, acessórios e manutenção no Cambuci, São Paulo.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Links Rápidos</h4>
+                <ul>
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                    <li><a href="#privacidade">Privacidade</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contato</h4>
+                <ul class="footer-contato">
+                    <li><i class="fas fa-phone"></i> (11) 3865-4792</li>
+                    <li><i class="fas fa-location-dot"></i> Rua da Independência, 503 - Loja 1</li>
+                    <li><i class="fas fa-city"></i> Cambuci - São Paulo/SP</li>
+                    <li><i class="fas fa-mail-bulk"></i> CEP: 01524-001</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Dados da Empresa</h4>
+                <ul class="footer-contato">
+                    <li><i class="fas fa-file-invoice"></i> CNPJ: 07.405.516/0001-65</li>
+                    <li><i class="fas fa-barcode"></i> IE: 117.065.459.116</li>
+                    <li><i class="fas fa-calendar"></i> Aberta em 24/05/2005</li>
+                    <li><i class="fas fa-briefcase"></i> Micro Empresa</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 Sp Bikes Bicicletas e Pecas LTDA - Todos os direitos reservados.</p>
+                <p>CNPJ 07.405.516/0001-65 | São Paulo - SP</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
