@@ -1,439 +1,628 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sp Bikes - Bicicletas e Peças | Cambuci, São Paulo</title>
-    <meta name="description" content="Sp Bikes Bicicletas e Peças LTDA - Loja especializada em bicicletas, peças e acessórios no Cambuci, São Paulo. 21 anos de tradição. CNPJ 07.405.516/0001-65.">
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Suporte Fibras - Suporte humanizado 24/48h para internet fibra, telefone móvel, troca de titularidade, problemas de conexão, troca de plano e outros serviços. Atendimento em todo o Brasil." />
+  <meta name="keywords" content="suporte fibras, suporte internet fibra, telefone móvel, troca de titularidade, troca de plano, problemas de conexão, suporte humanizado, Starlink, Claro, TIM, Vivo, Giga Mais" />
+  <meta name="author" content="Suporte Fibras" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Suporte Fibras - Atendimento Humanizado 24/48h" />
+  <meta property="og:description" content="Suporte completo para internet fibra, telefone móvel, troca de titularidade, troca de plano e problemas de conexão. Atendimento em todo o Brasil." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <title>Suporte Fibras | Atendimento Humanizado 24/48h em Todo o Brasil</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 </head>
 <body>
 
-    <!-- Top Bar -->
-    <div class="topbar">
-        <div class="container topbar-content">
-            <span><i class="fas fa-phone-alt"></i> (11) 3865-4792</span>
-            <span><i class="fas fa-map-marker-alt"></i> Rua da Independência, 503 - Loja 1 - Cambuci, São Paulo</span>
-            <span><i class="fas fa-clock"></i> Seg a Sex: 9h às 18h | Sáb: 9h às 13h</span>
+  <!-- ===================== BARRA SUPERIOR ===================== -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <span><i class="fa-solid fa-shield-halved"></i> Suporte 100% Humanizado</span>
+      <span><i class="fa-solid fa-clock"></i> Atendimento 24/48h Online</span>
+      <span><i class="fa-solid fa-globe"></i> Atendimento em Todo o Brasil</span>
+      <a href="https://wa.me/5513981887178?text=Ol%C3%A1%2C%20preciso%20de%20suporte!" target="_blank" rel="noopener">
+        <i class="fa-brands fa-whatsapp"></i> (13) 98188-7178
+      </a>
+    </div>
+  </div>
+
+  <!-- ===================== HEADER / NAVEGAÇÃO ===================== -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-wifi"></i></span>
+        <span class="logo-text">Suporte<strong>Fibras</strong></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="#home">Início</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#operadoras">Operadoras</a></li>
+          <li><a href="#como-funciona">Como Funciona</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#privacidade">Privacidade</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <a href="https://wa.me/5513981887178?text=Ol%C3%A1%2C%20preciso%20de%20suporte!" target="_blank" rel="noopener" class="btn btn-whatsapp header-cta">
+        <i class="fa-brands fa-whatsapp"></i> Fale Conosco
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <span class="hero-badge"><i class="fa-solid fa-bolt"></i> Atendimento Imediato 24/48h</span>
+        <h1>Suporte Humanizado para <span>Internet Fibra</span> e <span>Telefonia Móvel</span></h1>
+        <p>
+          Resolvemos problemas de conexão, troca de titularidade, troca de plano,
+          suporte a telefone móvel e muito mais. Atendimento rápido, humano e
+          especializado em todo o Brasil.
+        </p>
+        <div class="hero-buttons">
+          <a href="https://wa.me/5513981887178?text=Ol%C3%A1%2C%20preciso%20de%20suporte%20urgente!" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg">
+            <i class="fa-brands fa-whatsapp"></i> Chamar no WhatsApp
+          </a>
+          <a href="#servicos" class="btn btn-outline btn-lg">
+            <i class="fa-solid fa-list-check"></i> Ver Serviços
+          </a>
         </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <strong>24/48h</strong>
+            <span>Online</span>
+          </div>
+          <div class="stat">
+            <strong>100%</strong>
+            <span>Humanizado</span>
+          </div>
+          <div class="stat">
+            <strong>Brasil</strong>
+            <span>Atendimento</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-card-header">
+          <i class="fa-solid fa-headset"></i>
+          <span>Suporte Agora</span>
+        </div>
+        <ul class="hero-card-list">
+          <li><i class="fa-solid fa-check-circle"></i> Problemas de conexão</li>
+          <li><i class="fa-solid fa-check-circle"></i> Troca de titularidade</li>
+          <li><i class="fa-solid fa-check-circle"></i> Troca de plano</li>
+          <li><i class="fa-solid fa-check-circle"></i> Telefone móvel</li>
+          <li><i class="fa-solid fa-check-circle"></i> Outros serviços</li>
+        </ul>
+        <a href="https://wa.me/5513981887178?text=Ol%C3%A1%2C%20quero%20atendimento%20agora!" target="_blank" rel="noopener" class="btn btn-whatsapp btn-block">
+          <i class="fa-brands fa-whatsapp"></i> Iniciar Atendimento
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FAIXA DE DESTAQUES ===================== -->
+  <section class="features-strip">
+    <div class="container features-strip-inner">
+      <div class="feature-item">
+        <i class="fa-solid fa-user-check"></i>
+        <div>
+          <strong>Atendimento Humano</strong>
+          <span>Sem robôs, sem enrolação</span>
+        </div>
+      </div>
+      <div class="feature-item">
+        <i class="fa-solid fa-clock"></i>
+        <div>
+          <strong>24/48h Online</strong>
+          <span>Sempre disponíveis</span>
+        </div>
+      </div>
+      <div class="feature-item">
+        <i class="fa-solid fa-map-location-dot"></i>
+        <div>
+          <strong>Todo o Brasil</strong>
+          <span>Suporte nacional</span>
+        </div>
+      </div>
+      <div class="feature-item">
+        <i class="fa-solid fa-lock"></i>
+        <div>
+          <strong>Segurança Total</strong>
+          <span>Dados protegidos</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVIÇOS ===================== -->
+  <section class="section" id="servicos">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="fa-solid fa-tools"></i> Nossos Serviços</span>
+        <h2>Suporte Completo para <span>Telecomunicações</span></h2>
+        <p>Atuamos em todas as frentes de suporte ao cliente. Escolha o serviço que você precisa e fale conosco pelo WhatsApp.</p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Serviço 1 -->
+        <article class="service-card">
+          <div class="service-icon bg-blue"><i class="fa-solid fa-wifi"></i></div>
+          <h3>Internet Fibra</h3>
+          <p>Instalação, configuração de roteador, lentidão, quedas de sinal e suporte técnico completo para sua internet fibra.</p>
+          <a href="https://wa.me/5513981887178?text=Ol%C3%A1%2C%20preciso%20de%20suporte%20para%20Internet%20Fibra!" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">
+            <i class="fa-brands fa-whatsapp"></i> Solicitar Suporte
+          </a>
+        </article>
+
+        <!-- Serviço 2 -->
+        <article class="service-card">
+          <div class="service-icon bg-green"><i class="fa-solid fa-mobile-screen-button"></i></div>
+          <h3>Telefone Móvel</h3>
+          <p>Suporte para chip, sinal, portabilidade, planos móveis, recargas e configuração de aparelhos celulares.</p>
+          <a href="https://wa.me/5513981887178?text=Ol%C3%A1%2C%20preciso%20de%20suporte%20para%20Telefone%20M%C3%B3vel!" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">
+            <i class="fa-brands fa-whatsapp"></i> Solicitar Suporte
+          </a>
+        </article>
+
+        <!-- Serviço 3 -->
+        <article class="service-card">
+          <div class="service-icon bg-purple"><i class="fa-solid fa-id-card"></i></div>
+          <h3>Troca de Titularidade</h3>
+          <p>Transferência de titularidade de linhas móveis e fixas com toda a documentação e orientação necessária.</p>
+          <a href="https://wa.me/5513981887178?text=Ol%C3%A1%2C%20preciso%20de%20Troca%20de%20Titularidade!" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">
+            <i class="fa-brands fa-whatsapp"></i> Solicitar Suporte
+          </a>
+        </article>
+
+        <!-- Serviço 4 -->
+        <article class="service-card">
+          <div class="service-icon bg-orange"><i class="fa-solid fa-plug-circle-exclamation"></i></div>
+          <h3>Problemas de Conexão</h3>
+          <p>Diagnóstico de lentidão, quedas constantes, sinal fraco, Wi-Fi instável e interferências na sua rede.</p>
+          <a href="https://wa.me/5513981887178?text=Ol%C3%A1%2C%20estou%20com%20Problemas%20de%20Conex%C3%A3o!" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">
+            <i class="fa-brands fa-whatsapp"></i> Solicitar Suporte
+          </a>
+        </article>
+
+        <!-- Serviço 5 -->
+        <article class="service-card">
+          <div class="service-icon bg-red"><i class="fa-solid fa-arrows-rotate"></i></div>
+          <h3>Trocar Plano</h3>
+          <p>Migração de plano, upgrade, downgrade e comparação de ofertas para você pagar menos e ter mais benefícios.</p>
+          <a href="https://wa.me/5513981887178?text=Ol%C3%A1%2C%20quero%20Trocar%20de%20Plano!" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">
+            <i class="fa-brands fa-whatsapp"></i> Solicitar Suporte
+          </a>
+        </article>
+
+        <!-- Serviço 6 -->
+        <article class="service-card">
+          <div class="service-icon bg-teal"><i class="fa-solid fa-headset"></i></div>
+          <h3>Suporte Outros Serviços</h3>
+          <p>Dúvidas sobre faturas, contratos, cancelamentos, agendamentos e qualquer outro serviço de telecomunicações.</p>
+          <a href="https://wa.me/5513981887178?text=Ol%C3%A1%2C%20preciso%20de%20Suporte%20para%20Outros%20Servi%C3%A7os!" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">
+            <i class="fa-brands fa-whatsapp"></i> Solicitar Suporte
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== OPERADORAS ===================== -->
+  <section class="section section-alt" id="operadoras">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="fa-solid fa-building"></i> Operadoras Atendidas</span>
+        <h2>Trabalhamos com as Principais <span>Operadoras do Brasil</span></h2>
+        <p>Conheça as operadoras parceiras e os códigos de atividade que atuamos.</p>
+      </div>
+
+      <div class="operators-grid">
+        <div class="operator-card">
+          <div class="operator-logo"><i class="fa-solid fa-satellite"></i></div>
+          <h3>Starlink Brazil</h3>
+          <p class="operator-cnpj">CNPJ: 40.154.884/0001-53</p>
+          <span class="operator-tag">Internet via Satélite</span>
+        </div>
+
+        <div class="operator-card">
+          <div class="operator-logo"><i class="fa-solid fa-network-wired"></i></div>
+          <h3>Giga Mais Fibra</h3>
+          <p class="operator-cnpj">CNPJ: 07.714.104/0001-07</p>
+          <span class="operator-tag">Fibra Óptica</span>
+        </div>
+
+        <div class="operator-card">
+          <div class="operator-logo"><i class="fa-solid fa-tower-cell"></i></div>
+          <h3>Claro S.A.</h3>
+          <p class="operator-cnpj">CNPJ: 40.432.544/0843-08</p>
+          <span class="operator-tag">Móvel e Fibra</span>
+        </div>
+
+        <div class="operator-card">
+          <div class="operator-logo"><i class="fa-solid fa-signal"></i></div>
+          <h3>TIM S.A.</h3>
+          <p class="operator-cnpj">CNPJ: 02.421.421/0001-11</p>
+          <span class="operator-tag">Telefonia Móvel</span>
+        </div>
+
+        <div class="operator-card">
+          <div class="operator-logo"><i class="fa-solid fa-broadcast-tower"></i></div>
+          <h3>Telefônica Brasil (Vivo)</h3>
+          <p class="operator-cnpj">CNPJ: 02.558.157/0001-62</p>
+          <span class="operator-tag">Móvel, Fixo e Fibra</span>
+        </div>
+      </div>
+
+      <div class="activities-box">
+        <h3><i class="fa-solid fa-briefcase"></i> Atividades Principais (CNAE)</h3>
+        <div class="activities-grid">
+          <div class="activity-item">
+            <span class="activity-code">61.30-2-00</span>
+            <span class="activity-name">Telecomunicações por satélite</span>
+          </div>
+          <div class="activity-item">
+            <span class="activity-code">61.20-5-01</span>
+            <span class="activity-name">Telefonia móvel celular</span>
+          </div>
+          <div class="activity-item">
+            <span class="activity-code">61.10-8-03</span>
+            <span class="activity-name">Serviços de comunicação multimídia - SCM</span>
+          </div>
+          <div class="activity-item">
+            <span class="activity-code">61.10-8-01</span>
+            <span class="activity-name">Serviços de telefonia fixa comutada - STFC</span>
+          </div>
+          <div class="activity-item">
+            <span class="activity-code">61.20-5-99</span>
+            <span class="activity-name">Serviços de telecomunicações sem fio não especificados anteriormente</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== COMO FUNCIONA ===================== -->
+  <section class="section" id="como-funciona">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="fa-solid fa-route"></i> Como Funciona</span>
+        <h2>Atendimento Simples em <span>3 Passos</span></h2>
+        <p>Sem burocracia, sem espera. Você fala com um atendente humano e resolve rápido.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">01</div>
+          <div class="step-icon"><i class="fa-brands fa-whatsapp"></i></div>
+          <h3>Entre em Contato</h3>
+          <p>Clique em qualquer botão de WhatsApp do site e fale diretamente com nossa equipe.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">02</div>
+          <div class="step-icon"><i class="fa-solid fa-comments"></i></div>
+          <h3>Relate seu Problema</h3>
+          <p>Conte o que está acontecendo. Nossa equipe humanizada vai te ouvir e orientar.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">03</div>
+          <div class="step-icon"><i class="fa-solid fa-circle-check"></i></div>
+          <h3>Resolvemos Juntos</h3>
+          <p>Acompanhamos o caso até a solução completa, com suporte 24/48h online.</p>
+        </div>
+      </div>
+
+      <div class="cta-banner">
+        <div>
+          <h3><i class="fa-solid fa-bolt"></i> Precisa de ajuda agora?</h3>
+          <p>Nossa equipe está online 24/48h para te atender em todo o Brasil.</p>
+        </div>
+        <a href="https://wa.me/5513981887178?text=Ol%C3%A1%2C%20preciso%20de%20ajuda%20agora!" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg">
+          <i class="fa-brands fa-whatsapp"></i> Falar com Atendente
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DEPOIMENTOS ===================== -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="fa-solid fa-star"></i> Depoimentos</span>
+        <h2>Clientes <span>Satisfeitos</span> em Todo o Brasil</h2>
+        <p>Veja o que dizem sobre nosso atendimento humanizado.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p>"Me ajudaram a resolver a queda de internet em minutos. Atendimento super atencioso!"</p>
+          <div class="testimonial-author"><i class="fa-solid fa-user-circle"></i> Mariana S. — São Paulo/SP</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p>"Fizeram a troca de titularidade do meu chip sem complicação. Recomendo demais!"</p>
+          <div class="testimonial-author"><i class="fa-solid fa-user-circle"></i> Carlos E. — Rio de Janeiro/RJ</div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p>"Troquei de plano e economizei muito. Suporte rápido e humanizado do início ao fim."</p>
+          <div class="testimonial-author"><i class="fa-solid fa-user-circle"></i> Fernanda L. — Belo Horizonte/MG</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="fa-solid fa-circle-question"></i> Perguntas Frequentes</span>
+        <h2>Tire suas <span>Dúvidas</span></h2>
+        <p>As perguntas mais comuns dos nossos clientes.</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Qual é o horário de atendimento?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Nosso atendimento funciona 24/48h online, ou seja, estamos disponíveis todos os dias, inclusive finais de semana e feriados.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Vocês atendem em todo o Brasil?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Sim! Atendemos clientes de todo o território nacional, com suporte humanizado e especializado.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Como faço para trocar de titularidade?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Basta entrar em contato pelo WhatsApp. Nossa equipe vai te orientar sobre a documentação necessária e acompanhar todo o processo.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Quais operadoras vocês atendem?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Atuamos com Starlink Brazil, Giga Mais Fibra, Claro, TIM e Telefônica Brasil (Vivo), entre outras operadoras do setor.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>O atendimento é humanizado mesmo?</span>
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Sim! Você fala com pessoas reais, treinadas para te ouvir e resolver seu problema com atenção e empatia.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== POLÍTICA DE PRIVACIDADE ===================== -->
+  <section class="section section-alt" id="privacidade">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="fa-solid fa-shield-halved"></i> Política de Privacidade</span>
+        <h2>Política de <span>Privacidade</span> e Proteção de Dados</h2>
+        <p>Transparência e segurança no tratamento dos seus dados pessoais.</p>
+      </div>
+
+      <div class="privacy-box">
+        <h3>1. Introdução</h3>
+        <p>
+          A <strong>Suporte Fibras</strong> valoriza a privacidade e a segurança dos dados pessoais de seus clientes e visitantes.
+          Esta Política de Privacidade descreve como coletamos, utilizamos, armazenamos, compartilhamos e protegemos as informações
+          fornecidas por você ao utilizar nosso site e nossos serviços de suporte em telecomunicações, em conformidade com a
+          Lei Geral de Proteção de Dados Pessoais (LGPD - Lei nº 13.709/2018) e demais legislações aplicáveis.
+        </p>
+
+        <h3>2. Dados Coletados</h3>
+        <p>Podemos coletar os seguintes tipos de dados pessoais:</p>
+        <ul>
+          <li><strong>Dados de identificação:</strong> nome completo, CPF/CNPJ, RG, data de nascimento;</li>
+          <li><strong>Dados de contato:</strong> endereço de e-mail, número de telefone, número de WhatsApp, endereço residencial;</li>
+          <li><strong>Dados de navegação:</strong> endereço IP, tipo de navegador, dispositivo utilizado, páginas visitadas, tempo de permanência;</li>
+          <li><strong>Dados de serviços:</strong> informações sobre o serviço solicitado, operadora, plano, histórico de atendimento.</li>
+        </ul>
+
+        <h3>3. Finalidade do Tratamento</h3>
+        <p>Os dados coletados são utilizados para as seguintes finalidades:</p>
+        <ul>
+          <li>Prestar atendimento e suporte ao cliente de forma personalizada;</li>
+          <li>Identificar e resolver problemas de conexão, telefonia móvel e demais serviços;</li>
+          <li>Realizar troca de titularidade e troca de plano junto às operadoras parceiras;</li>
+          <li>Enviar comunicações sobre serviços, novidades e promoções;</li>
+          <li>Melhorar a experiência do usuário em nosso site;</li>
+          <li>Cumprir obrigações legais e regulatórias.</li>
+        </ul>
+
+        <h3>4. Base Legal</h3>
+        <p>
+          O tratamento de dados pessoais é realizado com base no consentimento do titular, na execução de contrato,
+          no cumprimento de obrigação legal ou regulatória e no legítimo interesse, conforme previsto na LGPD.
+        </p>
+
+        <h3>5. Compartilhamento de Dados</h3>
+        <p>
+          Não vendemos nem alugamos seus dados pessoais. O compartilhamento ocorre apenas quando necessário para a prestação
+          dos serviços, com operadoras parceiras (Starlink Brazil, Giga Mais Fibra, Claro, TIM e Telefônica Brasil/Vivo),
+          prestadores de serviços tecnológicos e autoridades competentes, sempre com garantia de segurança e confidencialidade.
+        </p>
+
+        <h3>6. Segurança dos Dados</h3>
+        <p>
+          Adotamos medidas técnicas e organizacionais para proteger seus dados contra acesso não autorizado, perda, alteração
+          ou destruição, incluindo criptografia, controles de acesso e monitoramento contínuo.
+        </p>
+
+        <h3>7. Cookies e Tecnologias Semelhantes</h3>
+        <p>
+          Utilizamos cookies para melhorar a navegação, personalizar conteúdo e analisar o tráfego do site. Você pode gerenciar
+          ou desativar os cookies nas configurações do seu navegador, a qualquer momento.
+        </p>
+
+        <h3>8. Direitos do Titular</h3>
+        <p>Você tem o direito de:</p>
+        <ul>
+          <li>Confirmar a existência de tratamento de seus dados;</li>
+          <li>Acessar seus dados pessoais;</li>
+          <li>Corrigir dados incompletos, inexatos ou desatualizados;</li>
+          <li>Solicitar anonimização, bloqueio ou eliminação de dados desnecessários;</li>
+          <li>Solicitar a portabilidade dos dados;</li>
+          <li>Revogar o consentimento a qualquer momento;</li>
+          <li>Obter informações sobre o compartilhamento de dados.</li>
+        </ul>
+
+        <h3>9. Retenção dos Dados</h3>
+        <p>
+          Os dados pessoais serão mantidos apenas pelo tempo necessário para cumprir as finalidades para as quais foram coletados
+          ou para atender obrigações legais e regulatórias.
+        </p>
+
+        <h3>10. Atendimento e Contato</h3>
+        <p>
+          Para exercer seus direitos ou esclarecer dúvidas sobre esta Política de Privacidade, entre em contato conosco pelo
+          WhatsApp <strong>(13) 98188-7178</strong> ou pelos nossos canais de atendimento.
+        </p>
+
+        <h3>11. Atualizações</h3>
+        <p>
+          Esta Política de Privacidade pode ser atualizada periodicamente. Recomendamos que você a revise regularmente para
+          estar sempre informado sobre como protegemos seus dados.
+        </p>
+
+        <p class="privacy-date"><i class="fa-solid fa-calendar-days"></i> Última atualização: 2025</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTATO ===================== -->
+  <section class="section" id="contato">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="fa-solid fa-envelope"></i> Contato</span>
+        <h2>Fale com a <span>Suporte Fibras</span></h2>
+        <p>Estamos prontos para te atender 24/48h online em todo o Brasil.</p>
+      </div>
+
+      <div class="contact-grid">
+        <a href="https://wa.me/5513981887178?text=Ol%C3%A1%2C%20preciso%20de%20suporte!" target="_blank" rel="noopener" class="contact-card contact-whatsapp">
+          <i class="fa-brands fa-whatsapp"></i>
+          <h3>WhatsApp</h3>
+          <p>(13) 98188-7178</p>
+          <span class="contact-cta">Clique para chamar <i class="fa-solid fa-arrow-right"></i></span>
+        </a>
+
+        <div class="contact-card">
+          <i class="fa-solid fa-clock"></i>
+          <h3>Horário</h3>
+          <p>24/48h Online</p>
+          <span class="contact-cta">Todos os dias</span>
+        </div>
+
+        <div class="contact-card">
+          <i class="fa-solid fa-globe"></i>
+          <h3>Abrangência</h3>
+          <p>Todo o Brasil</p>
+          <span class="contact-cta">Suporte Nacional</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <a href="#home" class="logo footer-logo">
+          <span class="logo-icon"><i class="fa-solid fa-wifi"></i></span>
+          <span class="logo-text">Suporte<strong>Fibras</strong></span>
+        </a>
+        <p>Suporte humanizado 24/48h para internet fibra, telefone móvel, troca de titularidade, troca de plano e outros serviços em todo o Brasil.</p>
+        <a href="https://wa.me/5513981887178?text=Ol%C3%A1%2C%20preciso%20de%20suporte!" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">
+          <i class="fa-brands fa-whatsapp"></i> (13) 98188-7178
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="#servicos">Internet Fibra</a></li>
+          <li><a href="#servicos">Telefone Móvel</a></li>
+          <li><a href="#servicos">Troca de Titularidade</a></li>
+          <li><a href="#servicos">Problemas de Conexão</a></li>
+          <li><a href="#servicos">Trocar Plano</a></li>
+          <li><a href="#servicos">Suporte Outros Serviços</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#home">Início</a></li>
+          <li><a href="#operadoras">Operadoras</a></li>
+          <li><a href="#como-funciona">Como Funciona</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#privacidade">Política de Privacidade</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Atendimento</h4>
+        <ul class="footer-contact-list">
+          <li><i class="fa-brands fa-whatsapp"></i> (13) 98188-7178</li>
+          <li><i class="fa-solid fa-clock"></i> 24/48h Online</li>
+          <li><i class="fa-solid fa-globe"></i> Todo o Brasil</li>
+          <li><i class="fa-solid fa-user-check"></i> 100% Humanizado</li>
+        </ul>
+      </div>
     </div>
 
-    <!-- Header -->
-    <header class="header">
-        <div class="container header-content">
-            <a href="#home" class="logo">
-                <i class="fas fa-bicycle"></i>
-                <div>
-                    <span class="logo-main">SP BIKES</span>
-                    <span class="logo-sub">Bicicletas e Peças</span>
-                </div>
-            </a>
-            <nav class="nav" id="nav">
-                <ul>
-                    <li><a href="#home"><i class="fas fa-home"></i> Início</a></li>
-                    <li><a href="#sobre"><i class="fas fa-info-circle"></i> Sobre</a></li>
-                    <li><a href="#produtos"><i class="fas fa-store"></i> Produtos</a></li>
-                    <li><a href="#servicos"><i class="fas fa-tools"></i> Serviços</a></li>
-                    <li><a href="#empresa"><i class="fas fa-building"></i> Empresa</a></li>
-                    <li><a href="#contato"><i class="fas fa-envelope"></i> Contato</a></li>
-                    <li><a href="#privacidade"><i class="fas fa-shield-alt"></i> Privacidade</a></li>
-                </ul>
-            </nav>
-            <button class="menu-toggle" id="menuToggle" aria-label="Menu">
-                <i class="fas fa-bars"></i>
-            </button>
-        </div>
-    </header>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2025 Suporte Fibras. Todos os direitos reservados.</p>
+        <p>Atendimento humanizado 24/48h em todo o Brasil.</p>
+      </div>
+    </div>
+  </footer>
 
-    <!-- Hero -->
-    <section class="hero" id="home">
-        <div class="container hero-content">
-            <div class="hero-text">
-                <span class="badge"><i class="fas fa-star"></i> 21 anos de tradição</span>
-                <h1>Pedale com quem entende de <span>bicicletas</span></h1>
-                <p>Bicicletas, peças, acessórios e manutenção especializada no coração do Cambuci, São Paulo. Qualidade e confiança desde 2005.</p>
-                <div class="hero-buttons">
-                    <a href="#produtos" class="btn btn-primary"><i class="fas fa-bicycle"></i> Ver Produtos</a>
-                    <a href="#contato" class="btn btn-outline"><i class="fas fa-phone"></i> Fale Conosco</a>
-                </div>
-                <div class="hero-stats">
-                    <div><strong>21+</strong><span>Anos de mercado</span></div>
-                    <div><strong>100%</strong><span>Clientes satisfeitos</span></div>
-                    <div><strong>SP</strong><span>Cambuci, São Paulo</span></div>
-                </div>
-            </div>
-            <div class="hero-icon">
-                <i class="fas fa-bicycle"></i>
-            </div>
-        </div>
-    </section>
+  <!-- ===================== BOTÃO FLUTUANTE WHATSAPP ===================== -->
+  <a href="https://wa.me/5513981887178?text=Ol%C3%A1%2C%20preciso%20de%20suporte!" target="_blank" rel="noopener" class="float-whatsapp" aria-label="Falar no WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="float-whatsapp-label">Fale Conosco</span>
+  </a>
 
-    <!-- Sobre -->
-    <section class="section sobre" id="sobre">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag"><i class="fas fa-info-circle"></i> Sobre a Loja</span>
-                <h2>Sp Bikes: paixão por duas rodas</h2>
-                <p>Desde 2005, a Sp Bikes atende ciclistas de toda a região do Cambuci com bicicletas, peças e acessórios de qualidade.</p>
-            </div>
-            <div class="sobre-grid">
-                <div class="sobre-card">
-                    <i class="fas fa-award"></i>
-                    <h3>21 Anos de Experiência</h3>
-                    <p>Fundada em 24/05/2005, somos referência em bicicletas e peças no bairro do Cambuci, com atendimento personalizado e produtos de qualidade.</p>
-                </div>
-                <div class="sobre-card">
-                    <i class="fas fa-hand-holding-heart"></i>
-                    <h3>Atendimento Próximo</h3>
-                    <p>Você é atendido por quem entende do assunto. Orientamos desde a escolha da bicicleta ideal até a manutenção e troca de peças.</p>
-                </div>
-                <div class="sobre-card">
-                    <i class="fas fa-bicycle"></i>
-                    <h3>Variedade de Produtos</h3>
-                    <p>Bicicletas urbanas, infantis, peças, pneus, câmaras, acessórios e componentes para todos os estilos de pedal.</p>
-                </div>
-                <div class="sobre-card">
-                    <i class="fas fa-shield-halved"></i>
-                    <h3>Confiança Comprovada</h3>
-                    <p>Micro empresa legalmente constituída, cadastrada sob o CNPJ 07.405.516/0001-65, com inscrição estadual ativa e emissores de nota fiscal.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Produtos -->
-    <section class="section produtos" id="produtos">
-        <div class="container">
-            <div class="section-header light">
-                <span class="section-tag"><i class="fas fa-store"></i> Nossos Produtos</span>
-                <h2>Encontre o que você precisa</h2>
-                <p>Trabalhamos com os melhores produtos para o seu pedal.</p>
-            </div>
-            <div class="produtos-grid">
-                <div class="produto-card">
-                    <div class="produto-icon"><i class="fas fa-bicycle"></i></div>
-                    <h3>Bicicletas</h3>
-                    <p>Mountain bike, speed, urbana, infantil e elétrica. Diversas marcas e modelos para todos os perfis.</p>
-                    <span class="tag">Ver modelos</span>
-                </div>
-                <div class="produto-card">
-                    <div class="produto-icon"><i class="fas fa-gear"></i></div>
-                    <h3>Peças e Componentes</h3>
-                    <p>Correntes, câmbios, freios, pedivela, selins, guidões e tudo para reparar sua bike.</p>
-                    <span class="tag">Ver peças</span>
-                </div>
-                <div class="produto-card">
-                    <div class="produto-icon"><i class="fas fa-circle-notch"></i></div>
-                    <h3>Pneus e Câmaras</h3>
-                    <p>Pneus de estrada, trilha e uso urbano, além de câmaras de ar, protetores e válvulas.</p>
-                    <span class="tag">Ver pneus</span>
-                </div>
-                <div class="produto-card">
-                    <div class="produto-icon"><i class="fas fa-helmet-safety"></i></div>
-                    <h3>Acessórios</h3>
-                    <p>Capacetes, luvas, buzinas, lanternas, cadeados, bagageiros e muito mais para sua segurança.</p>
-                    <span class="tag">Ver acessórios</span>
-                </div>
-                <div class="produto-card">
-                    <div class="produto-icon"><i class="fas fa-child"></i></div>
-                    <h3>Linha Infantil</h3>
-                    <p>Bicicletas infantis com rodinhas, capacetes, joelheiras e itens para os pequenos ciclistas.</p>
-                    <span class="tag">Ver infantil</span>
-                </div>
-                <div class="produto-card">
-                    <div class="produto-icon"><i class="fas fa-bolt"></i></div>
-                    <h3>Bikes Elétricas</h3>
-                    <p>Bicicletas elétricas com baterias de alta autonomia e assistência de pedal, ideais para o dia a dia.</p>
-                    <span class="tag">Ver elétricas</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Serviços -->
-    <section class="section servicos" id="servicos">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag"><i class="fas fa-tools"></i> Serviços</span>
-                <h2>Manutenção e cuidados com sua bike</h2>
-                <p>Conte com a Sp Bikes para manter sua bicicleta em perfeito estado.</p>
-            </div>
-            <div class="servicos-grid">
-                <div class="servico-item">
-                    <i class="fas fa-wrench"></i>
-                    <h4>Revisão Completa</h4>
-                    <p>Revisão geral da bicicleta, ajuste de freios, troca de peças e lubrificação.</p>
-                </div>
-                <div class="servico-item">
-                    <i class="fas fa-gears"></i>
-                    <h4>Troca de Peças</h4>
-                    <p>Substituição de câmbios, correntes, pneus, câmaras e demais componentes.</p>
-                </div>
-                <div class="servico-item">
-                    <i class="fas fa-circle-check"></i>
-                    <h4>Regulagem de Freios</h4>
-                    <p>Ajuste de freios V-brake e a disco, garantindo segurança no seu pedal.</p>
-                </div>
-                <div class="servico-item">
-                    <i class="fas fa-screwdriver-wrench"></i>
-                    <h4>Montagem</h4>
-                    <p>Montagem de bicicletas novas, com ajuste de selim, guidão e calibragem.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Empresa / Dados -->
-    <section class="section empresa" id="empresa">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag"><i class="fas fa-building"></i> Dados da Empresa</span>
-                <h2>Informações de Registro</h2>
-                <p>Transparência e regularidade são prioridades para a Sp Bikes.</p>
-            </div>
-            <div class="empresa-grid">
-                <div class="empresa-item">
-                    <i class="fas fa-id-card"></i>
-                    <div>
-                        <span>Razão Social</span>
-                        <strong>Sp Bikes Bicicletas e Pecas LTDA</strong>
-                    </div>
-                </div>
-                <div class="empresa-item">
-                    <i class="fas fa-store"></i>
-                    <div>
-                        <span>Nome Fantasia</span>
-                        <strong>Sp Bikes</strong>
-                    </div>
-                </div>
-                <div class="empresa-item">
-                    <i class="fas fa-file-invoice"></i>
-                    <div>
-                        <span>CNPJ</span>
-                        <strong>07.405.516/0001-65</strong>
-                    </div>
-                </div>
-                <div class="empresa-item">
-                    <i class="fas fa-barcode"></i>
-                    <div>
-                        <span>Inscrição Estadual (SP)</span>
-                        <strong>117.065.459.116</strong>
-                    </div>
-                </div>
-                <div class="empresa-item">
-                    <i class="fas fa-calendar-check"></i>
-                    <div>
-                        <span>Data de Abertura</span>
-                        <strong>24/05/2005</strong>
-                    </div>
-                </div>
-                <div class="empresa-item">
-                    <i class="fas fa-briefcase"></i>
-                    <div>
-                        <span>Porte</span>
-                        <strong>Micro Empresa</strong>
-                    </div>
-                </div>
-                <div class="empresa-item">
-                    <i class="fas fa-scale-balanced"></i>
-                    <div>
-                        <span>Natureza Jurídica</span>
-                        <strong>Sociedade Empresária Limitada</strong>
-                    </div>
-                </div>
-                <div class="empresa-item">
-                    <i class="fas fa-bicycle"></i>
-                    <div>
-                        <span>Atividade Principal</span>
-                        <strong>47.63-6-03 - Comércio varejista de bicicletas e triciclos; peças e acessórios</strong>
-                    </div>
-                </div>
-                <div class="empresa-item">
-                    <i class="fas fa-location-dot"></i>
-                    <div>
-                        <span>Endereço</span>
-                        <strong>Rua da Independência, 503 - Loja 1 - Cambuci, São Paulo - SP</strong>
-                    </div>
-                </div>
-                <div class="empresa-item">
-                    <i class="fas fa-mail-bulk"></i>
-                    <div>
-                        <span>CEP</span>
-                        <strong>01524-001</strong>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contato -->
-    <section class="section contato" id="contato">
-        <div class="container">
-            <div class="section-header light">
-                <span class="section-tag"><i class="fas fa-envelope"></i> Contato</span>
-                <h2>Fale com a Sp Bikes</h2>
-                <p>Estamos prontos para atender você.</p>
-            </div>
-            <div class="contato-grid">
-                <div class="contato-card">
-                    <i class="fas fa-phone"></i>
-                    <h3>Telefone</h3>
-                    <p><a href="tel:+551138654792">(11) 3865-4792</a></p>
-                </div>
-                <div class="contato-card">
-                    <i class="fas fa-location-dot"></i>
-                    <h3>Endereço</h3>
-                    <p>Rua da Independência, 503 - Loja 1<br>Cambuci - São Paulo/SP<br>CEP: 01524-001</p>
-                </div>
-                <div class="contato-card">
-                    <i class="fas fa-clock"></i>
-                    <h3>Horário</h3>
-                    <p>Segunda a Sexta: 9h às 18h<br>Sábado: 9h às 13h<br>Domingo: Fechado</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Política de Privacidade -->
-    <section class="section privacidade" id="privacidade">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag"><i class="fas fa-shield-halved"></i> Política de Privacidade</span>
-                <h2>Política de Privacidade da Sp Bikes</h2>
-                <p>Última atualização: 01 de janeiro de 2025</p>
-            </div>
-            <div class="privacidade-conteudo">
-                <h3>1. Introdução</h3>
-                <p>A <strong>Sp Bikes Bicicletas e Pecas LTDA</strong>, inscrita no CNPJ sob o nº <strong>07.405.516/0001-65</strong>, com sede na Rua da Independência, 503 - Loja 1, Cambuci, São Paulo/SP, CEP 01524-001, valoriza a privacidade e a segurança dos dados pessoais de seus clientes, visitantes e usuários do site. Esta Política de Privacidade descreve como coletamos, utilizamos, armazenamos e protegemos as informações fornecidas por você ao utilizar nossos serviços e nosso site.</p>
-                <p>Ao acessar e utilizar o site da Sp Bikes, você declara estar ciente e concordar com as práticas descritas nesta política, em conformidade com a Lei Geral de Proteção de Dados Pessoais (LGPD - Lei nº 13.709/2018) e demais legislações aplicáveis.</p>
-
-                <h3>2. Dados Coletados</h3>
-                <p>Podemos coletar as seguintes categorias de dados pessoais:</p>
-                <ul>
-                    <li><strong>Dados de identificação:</strong> nome completo, CPF, RG, data de nascimento, endereço de e-mail e número de telefone;</li>
-                    <li><strong>Dados de contato:</strong> endereço residencial ou comercial, CEP, cidade e estado;</li>
-                    <li><strong>Dados de navegação:</strong> endereço IP, tipo de navegador, páginas visitadas, tempo de permanência no site e dados de cookies;</li>
-                    <li><strong>Dados de transações:</strong> informações relacionadas a compras, orçamentos e serviços solicitados.</li>
-                </ul>
-
-                <h3>3. Finalidade da Coleta</h3>
-                <p>Os dados pessoais coletados são utilizados para as seguintes finalidades:</p>
-                <ul>
-                    <li>Processar pedidos, orçamentos e prestação de serviços;</li>
-                    <li>Entrar em contato para esclarecer dúvidas ou fornecer suporte;</li>
-                    <li>Enviar comunicações sobre novidades, promoções e ofertas (mediante consentimento);</li>
-                    <li>Melhorar a experiência de navegação e personalizar o conteúdo do site;</li>
-                    <li>Cumprir obrigações legais, fiscais e regulatórias;</li>
-                    <li>Prevenir fraudes e garantir a segurança das transações.</li>
-                </ul>
-
-                <h3>4. Base Legal</h3>
-                <p>O tratamento dos dados pessoais é realizado com base nas seguintes hipóteses legais previstas na LGPD:</p>
-                <ul>
-                    <li><strong>Consentimento:</strong> quando você nos autoriza expressamente a tratar seus dados;</li>
-                    <li><strong>Execução de contrato:</strong> quando necessário para cumprir obrigações decorrentes de compra ou serviço;</li>
-                    <li><strong>Obrigação legal:</strong> quando exigido por lei ou autoridade competente;</li>
-                    <li><strong>Legítimo interesse:</strong> para melhorar nossos serviços e garantir segurança, respeitando seus direitos.</li>
-                </ul>
-
-                <h3>5. Compartilhamento de Dados</h3>
-                <p>A Sp Bikes não vende, aluga ou comercializa seus dados pessoais. O compartilhamento pode ocorrer apenas com:</p>
-                <ul>
-                    <li>Prestadores de serviços que auxiliam na operação do site e no atendimento ao cliente, sob obrigação de confidencialidade;</li>
-                    <li>Autoridades públicas, quando legalmente exigido;</li>
-                    <li>Parceiros comerciais, mediante seu consentimento prévio e expresso.</li>
-                </ul>
-
-                <h3>6. Cookies e Tecnologias Semelhantes</h3>
-                <p>Nosso site pode utilizar cookies e tecnologias similares para melhorar a experiência do usuário, analisar o tráfego e personalizar anúncios. Você pode desabilitar os cookies nas configurações do seu navegador, mas isso pode afetar algumas funcionalidades do site. O uso de cookies também está sujeito às políticas do Google, quando aplicável, especialmente em campanhas publicitárias veiculadas via Google Ads.</p>
-
-                <h3>7. Armazenamento e Segurança</h3>
-                <p>Os dados coletados são armazenados em ambientes seguros, com controles de acesso, criptografia e monitoramento contínuo. Adotamos medidas técnicas e administrativas adequadas para proteger suas informações contra acessos não autorizados, perda, alteração ou destruição. Os dados são mantidos pelo tempo necessário para cumprir as finalidades descritas ou conforme exigido por lei.</p>
-
-                <h3>8. Direitos do Titular</h3>
-                <p>Nos termos da LGPD, você tem direito a:</p>
-                <ul>
-                    <li>Confirmar a existência de tratamento de seus dados;</li>
-                    <li>Acessar seus dados pessoais;</li>
-                    <li>Corrigir dados incompletos, inexatos ou desatualizados;</li>
-                    <li>Solicitar a anonimização, bloqueio ou eliminação de dados desnecessários;</li>
-                    <li>Revogar o consentimento a qualquer momento;</li>
-                    <li>Solicitar a portabilidade dos dados;</li>
-                    <li>Obter informações sobre o compartilhamento de dados.</li>
-                </ul>
-                <p>Para exercer seus direitos, entre em contato pelo telefone <strong>(11) 3865-4792</strong> ou diretamente em nossa loja.</p>
-
-                <h3>9. Dados de Menores</h3>
-                <p>A Sp Bikes não coleta intencionalmente dados de menores de 18 anos sem o consentimento dos pais ou responsáveis legais. Caso identifiquemos coleta indevida, os dados serão eliminados.</p>
-
-                <h3>10. Alterações nesta Política</h3>
-                <p>Esta Política de Privacidade pode ser atualizada periodicamente para refletir mudanças nas práticas da empresa ou na legislação aplicável. Recomendamos que você revise esta página regularmente. O uso contínuo do site após alterações implica concordância com a nova versão.</p>
-
-                <h3>11. Contato</h3>
-                <p>Em caso de dúvidas sobre esta Política de Privacidade ou sobre o tratamento de seus dados pessoais, entre em contato:</p>
-                <ul>
-                    <li><strong>Sp Bikes Bicicletas e Pecas LTDA</strong></li>
-                    <li>CNPJ: 07.405.516/0001-65</li>
-                    <li>Endereço: Rua da Independência, 503 - Loja 1 - Cambuci, São Paulo/SP - CEP 01524-001</li>
-                    <li>Telefone: (11) 3865-4792</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container footer-grid">
-            <div class="footer-col">
-                <div class="logo footer-logo">
-                    <i class="fas fa-bicycle"></i>
-                    <div>
-                        <span class="logo-main">SP BIKES</span>
-                        <span class="logo-sub">Bicicletas e Peças</span>
-                    </div>
-                </div>
-                <p>Há 21 anos pedalando junto com você. Bicicletas, peças, acessórios e manutenção no Cambuci, São Paulo.</p>
-            </div>
-            <div class="footer-col">
-                <h4>Links Rápidos</h4>
-                <ul>
-                    <li><a href="#home">Início</a></li>
-                    <li><a href="#sobre">Sobre</a></li>
-                    <li><a href="#produtos">Produtos</a></li>
-                    <li><a href="#servicos">Serviços</a></li>
-                    <li><a href="#contato">Contato</a></li>
-                    <li><a href="#privacidade">Privacidade</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Contato</h4>
-                <ul class="footer-contato">
-                    <li><i class="fas fa-phone"></i> (11) 3865-4792</li>
-                    <li><i class="fas fa-location-dot"></i> Rua da Independência, 503 - Loja 1</li>
-                    <li><i class="fas fa-city"></i> Cambuci - São Paulo/SP</li>
-                    <li><i class="fas fa-mail-bulk"></i> CEP: 01524-001</li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>Dados da Empresa</h4>
-                <ul class="footer-contato">
-                    <li><i class="fas fa-file-invoice"></i> CNPJ: 07.405.516/0001-65</li>
-                    <li><i class="fas fa-barcode"></i> IE: 117.065.459.116</li>
-                    <li><i class="fas fa-calendar"></i> Aberta em 24/05/2005</li>
-                    <li><i class="fas fa-briefcase"></i> Micro Empresa</li>
-                </ul>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <div class="container">
-                <p>&copy; 2025 Sp Bikes Bicicletas e Pecas LTDA - Todos os direitos reservados.</p>
-                <p>CNPJ 07.405.516/0001-65 | São Paulo - SP</p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
